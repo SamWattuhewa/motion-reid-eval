@@ -1,0 +1,40 @@
+hapt: 30 participants, 11 conditions, B=2000
+motionsense: 24 participants, 11 conditions, B=2000
+wisdm_watch: 51 participants, 11 conditions, B=2000
+
+Intervals CONDITIONAL ON THE FIXED SELECTIONS (pp of window top-1; 95% percentile, paired participant bootstrap):
+    dataset  limit                                    quantity         choice    est     lo     hi  p_gt0  p_gt2
+       hapt    3.0               naive (A1-random) choice cost   P4_noise_0.5   0.00   0.00   0.00   0.00   0.00
+       hapt    3.0         naive (A1-random) risk misstatement   P4_noise_0.5 -14.65 -24.43  -5.18   0.00   0.00
+       hapt    3.0       attacker-only (A2-random) choice cost   P4_noise_0.5   0.00   0.00   0.00   0.00   0.00
+       hapt    3.0 attacker-only (A2-random) risk misstatement   P4_noise_0.5 -54.07 -61.84 -46.49   0.00   0.00
+       hapt    5.0               naive (A1-random) choice cost   P4_noise_1.0   0.00   0.00   0.00   0.00   0.00
+       hapt    5.0         naive (A1-random) risk misstatement   P4_noise_1.0  12.85   3.47  22.04   1.00   0.99
+       hapt    5.0       attacker-only (A2-random) choice cost  P3_quantise_4   0.54  -2.29   3.64   0.64   0.17
+       hapt    5.0 attacker-only (A2-random) risk misstatement  P3_quantise_4 -36.09 -42.26 -29.78   0.00   0.00
+motionsense    3.0               naive (A1-random) choice cost   P4_noise_0.5   0.00   0.00   0.00   0.00   0.00
+motionsense    3.0         naive (A1-random) risk misstatement   P4_noise_0.5 -10.64 -19.47  -2.11   0.01   0.00
+motionsense    3.0       attacker-only (A2-random) choice cost   P4_noise_0.5   0.00   0.00   0.00   0.00   0.00
+motionsense    3.0 attacker-only (A2-random) risk misstatement   P4_noise_0.5 -38.98 -45.42 -32.52   0.00   0.00
+motionsense    5.0               naive (A1-random) choice cost   P4_noise_1.0   0.00   0.00   0.00   0.00   0.00
+motionsense    5.0         naive (A1-random) risk misstatement   P4_noise_1.0  14.57   4.02  24.15   1.00   0.99
+motionsense    5.0       attacker-only (A2-random) choice cost  P3_quantise_4   0.77  -3.42   4.61   0.65   0.29
+motionsense    5.0 attacker-only (A2-random) risk misstatement  P3_quantise_4 -23.14 -27.73 -18.47   0.00   0.00
+wisdm_watch    3.0               naive (A1-random) choice cost   P4_noise_0.1   2.24   1.60   2.85   1.00   0.75
+wisdm_watch    3.0         naive (A1-random) risk misstatement   P4_noise_0.1   7.39   4.70  10.11   1.00   1.00
+wisdm_watch    3.0       attacker-only (A2-random) choice cost P3_quantise_16   0.00   0.00   0.00   0.00   0.00
+wisdm_watch    3.0 attacker-only (A2-random) risk misstatement P3_quantise_16 -11.65 -13.08 -10.26   0.00   0.00
+wisdm_watch    5.0               naive (A1-random) choice cost   P4_noise_0.1   2.24   1.60   2.85   1.00   0.75
+wisdm_watch    5.0         naive (A1-random) risk misstatement   P4_noise_0.1   7.39   4.70  10.11   1.00   1.00
+wisdm_watch    5.0       attacker-only (A2-random) choice cost P3_quantise_16   0.00   0.00   0.00   0.00   0.00
+wisdm_watch    5.0 attacker-only (A2-random) risk misstatement P3_quantise_16 -11.65 -13.08 -10.26   0.00   0.00
+wisdm_watch    NaN             A2-held noise 0.1 - quantise 16   P4_noise_0.1   2.24   1.60   2.85   1.00   0.75
+
+Supplementary: share of replicates where the fixed naive choice is still the A2-held best:
+    dataset  limit naive_choice  n_candidates  share_naive_choice_is_ref_best most_common_ref_best
+       hapt    3.0 P4_noise_0.5             8                           0.959         P4_noise_0.5
+       hapt    5.0 P4_noise_1.0            11                           0.519         P4_noise_1.0
+motionsense    3.0 P4_noise_0.5             7                           0.880         P4_noise_0.5
+motionsense    5.0 P4_noise_1.0            10                           0.652         P4_noise_1.0
+wisdm_watch    3.0 P4_noise_0.1             5                           0.000       P3_quantise_16
+wisdm_watch    5.0 P4_noise_0.1             5                           0.000       P3_quantise_16

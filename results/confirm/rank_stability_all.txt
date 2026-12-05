@@ -1,0 +1,69 @@
+
+######## hapt: NO ROBUST CHANGE (not evidence of stability)
+  margin 3 F1 pts: eligible 8, common (A1 defined) 8; excluded: ['P1_downsample_2', 'P2_magnitude', 'P3_quantise_4', 'P4_noise_1.0', 'P5_channels_acc', 'P5_channels_gyro', 'P5_channels_accz+mag', 'P6_summary']
+    A1-random vs A2-held: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.9286, tau_b_seed_mean=0.9286, robust=False
+    A1-random vs A2-held: set=common seeds 1-4 (sensitivity, no verdict), status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=1.0, tau_b_seed_mean=0.9464, robust=False
+    A1-random vs A2-random: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.6429, tau_b_seed_mean=0.6, robust=False
+    A2-random vs A2-held: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.7143, tau_b_seed_mean=0.6714, robust=False
+    A2-random vs A2-held: set=all-A2, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.7143, tau_b_seed_mean=0.6714, robust=False
+    A1-purged vs A2-held: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.7857, tau_b_seed_mean=0.7857, robust=False
+    A1-purged vs A2-purged: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.8571, tau_b_seed_mean=0.8571, robust=False
+  margin 5 F1 pts: eligible 12, common (A1 defined) 11; excluded: ['P2_magnitude', 'P5_channels_gyro', 'P5_channels_accz+mag', 'P6_summary']
+    A1-random vs A2-held: set=common, status=same winner, p=P4_noise_1.0, q=P4_noise_1.0, tau_b_means=0.9273, tau_b_seed_mean=0.9181, robust=False
+    A1-random vs A2-held: set=common seeds 1-4 (sensitivity, no verdict), status=same winner, p=P4_noise_1.0, q=P4_noise_1.0, tau_b_means=0.9636, tau_b_seed_mean=0.9249, robust=False
+    A1-random vs A2-random: set=common, status=winner changes, p=P4_noise_1.0, q=P3_quantise_4, kind=family change, adv_r1=0.181, adv_r2=0.075, reversals=5/5, tau_b_means=0.7091, tau_b_seed_mean=0.68, robust=True
+    A2-random vs A2-held: set=common, status=winner changes, p=P3_quantise_4, q=P4_noise_1.0, kind=family change, adv_r1=0.075, adv_r2=0.0054, reversals=3/5, tau_b_means=0.7091, tau_b_seed_mean=0.6921, robust=False
+    A2-random vs A2-held: set=all-A2, status=winner changes, p=P3_quantise_4, q=P4_noise_1.0, kind=family change, adv_r1=0.075, adv_r2=0.0054, reversals=3/5, tau_b_means=0.6061, tau_b_seed_mean=0.5736, robust=False
+    A1-purged vs A2-held: set=common, status=same winner, p=P4_noise_1.0, q=P4_noise_1.0, tau_b_means=0.8545, tau_b_seed_mean=0.8452, robust=False
+    A1-purged vs A2-purged: set=common, status=same winner, p=P4_noise_1.0, q=P4_noise_1.0, tau_b_means=0.9273, tau_b_seed_mean=0.92, robust=False
+  winning pair same at 5-pt margin: False
+
+######## motionsense: NO ROBUST CHANGE (not evidence of stability)
+  margin 3 F1 pts: eligible 7, common (A1 defined) 7; excluded: ['P1_downsample_5', 'P1_downsample_2', 'P2_magnitude', 'P3_quantise_4', 'P4_noise_1.0', 'P5_channels_acc', 'P5_channels_gyro', 'P5_channels_accz+mag', 'P6_summary']
+    A1-random vs A2-held: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=1.0, tau_b_seed_mean=0.8286, robust=False
+    A1-random vs A2-held: set=common seeds 1-4 (sensitivity, no verdict), status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=1.0, tau_b_seed_mean=0.9048, robust=False
+    A1-random vs A2-random: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.8095, tau_b_seed_mean=0.8095, robust=False
+    A2-random vs A2-held: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.8095, tau_b_seed_mean=0.7143, robust=False
+    A2-random vs A2-held: set=all-A2, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.8095, tau_b_seed_mean=0.7143, robust=False
+    A1-purged vs A2-held: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=1.0, tau_b_seed_mean=0.8476, robust=False
+    A1-purged vs A2-purged: set=common, status=same winner, p=P4_noise_0.5, q=P4_noise_0.5, tau_b_means=0.8095, tau_b_seed_mean=0.7905, robust=False
+  margin 5 F1 pts: eligible 10, common (A1 defined) 10; excluded: ['P1_downsample_2', 'P2_magnitude', 'P5_channels_acc', 'P5_channels_gyro', 'P5_channels_accz+mag', 'P6_summary']
+    A1-random vs A2-held: set=common, status=same winner, p=P4_noise_1.0, q=P4_noise_1.0, tau_b_means=0.9556, tau_b_seed_mean=0.8844, robust=False
+    A1-random vs A2-held: set=common seeds 1-4 (sensitivity, no verdict), status=same winner, p=P4_noise_1.0, q=P4_noise_1.0, tau_b_means=0.9556, tau_b_seed_mean=0.9111, robust=False
+    A1-random vs A2-random: set=common, status=winner changes, p=P4_noise_1.0, q=P3_quantise_4, kind=family change, adv_r1=0.1019, adv_r2=0.0943, reversals=5/5, tau_b_means=0.6889, tau_b_seed_mean=0.6889, robust=True
+    A2-random vs A2-held: set=common, status=winner changes, p=P3_quantise_4, q=P4_noise_1.0, kind=family change, adv_r1=0.0943, adv_r2=0.0077, reversals=5/5, tau_b_means=0.7333, tau_b_seed_mean=0.68, robust=False
+    A2-random vs A2-held: set=all-A2, status=winner changes, p=P3_quantise_4, q=P4_noise_1.0, kind=family change, adv_r1=0.0943, adv_r2=0.0077, reversals=5/5, tau_b_means=0.7333, tau_b_seed_mean=0.68, robust=False
+    A1-purged vs A2-held: set=common, status=same winner, p=P4_noise_1.0, q=P4_noise_1.0, tau_b_means=0.9556, tau_b_seed_mean=0.8933, robust=False
+    A1-purged vs A2-purged: set=common, status=winner changes, p=P4_noise_1.0, q=P3_quantise_4, kind=family change, adv_r1=0.0801, adv_r2=0.0737, reversals=5/5, tau_b_means=0.8222, tau_b_seed_mean=0.7956, robust=True
+  winning pair same at 5-pt margin: False
+
+######## wisdm_watch: ROBUST CHANGE
+  margin 3 F1 pts: eligible 5, common (A1 defined) 5; excluded: ['P1_downsample_5', 'P1_downsample_2', 'P2_magnitude', 'P3_quantise_4', 'P4_noise_0.25', 'P4_noise_0.5', 'P4_noise_1.0', 'P5_channels_acc', 'P5_channels_gyro', 'P5_channels_accz+mag', 'P6_summary']
+    A1-random vs A2-held: set=common, status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.034, adv_r2=0.0224, reversals=5/5, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=True
+    A1-random vs A2-held: set=common seeds 1-4 (sensitivity, no verdict), status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.0345, adv_r2=0.0222, reversals=4/4, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=False
+    A1-random vs A2-random: set=common, status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.034, adv_r2=0.0357, reversals=5/5, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=True
+    A2-random vs A2-held: set=common, status=same winner, p=P3_quantise_16, q=P3_quantise_16, tau_b_means=1.0, tau_b_seed_mean=1.0, robust=False
+    A2-random vs A2-held: set=all-A2, status=same winner, p=P3_quantise_16, q=P3_quantise_16, tau_b_means=1.0, tau_b_seed_mean=1.0, robust=False
+    A1-purged vs A2-held: set=common, status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.0348, adv_r2=0.0224, reversals=5/5, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=True
+    A1-purged vs A2-purged: set=common, status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.0348, adv_r2=0.0326, reversals=5/5, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=True
+  margin 5 F1 pts: eligible 6, common (A1 defined) 5; excluded: ['P1_downsample_5', 'P1_downsample_2', 'P2_magnitude', 'P3_quantise_4', 'P4_noise_0.25', 'P4_noise_0.5', 'P4_noise_1.0', 'P5_channels_gyro', 'P5_channels_accz+mag', 'P6_summary']
+    A1-random vs A2-held: set=common, status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.034, adv_r2=0.0224, reversals=5/5, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=True
+    A1-random vs A2-held: set=common seeds 1-4 (sensitivity, no verdict), status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.0345, adv_r2=0.0222, reversals=4/4, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=False
+    A1-random vs A2-random: set=common, status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.034, adv_r2=0.0357, reversals=5/5, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=True
+    A2-random vs A2-held: set=common, status=same winner, p=P3_quantise_16, q=P3_quantise_16, tau_b_means=1.0, tau_b_seed_mean=1.0, robust=False
+    A2-random vs A2-held: set=all-A2, status=same winner, p=P3_quantise_16, q=P3_quantise_16, tau_b_means=0.8667, tau_b_seed_mean=0.92, robust=False
+    A1-purged vs A2-held: set=common, status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.0348, adv_r2=0.0224, reversals=5/5, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=True
+    A1-purged vs A2-purged: set=common, status=winner changes, p=P4_noise_0.1, q=P3_quantise_16, kind=family change, adv_r1=0.0348, adv_r2=0.0326, reversals=5/5, tau_b_means=0.6, tau_b_seed_mean=0.6, robust=True
+  winning pair same at 5-pt margin: True
+
+==== Project outcome candidate: INCONCLUSIVE / heterogeneous (1/3 robust)
+
+Training share retained by purging (purged contrasts mix overlap removal with less data):
+dataset      who
+hapt         A1     0.523
+             A2     0.491
+motionsense  A1     0.497
+             A2     0.464
+wisdm_watch  A1     0.493
+             A2     0.459
+Wording: rankings 'apparently stable' or 'uncertain'; no equivalence or statistically established reversal claims without participant-cluster inference.

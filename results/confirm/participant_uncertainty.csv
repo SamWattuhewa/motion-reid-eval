@@ -1,0 +1,26 @@
+dataset,limit,quantity,choice,ref_best,est,lo,hi,p_gt0,p_gt2
+hapt,3.0,naive (A1-random) choice cost,P4_noise_0.5,P4_noise_0.5,0.0,0.0,0.0,0.0,0.0
+hapt,3.0,naive (A1-random) risk misstatement,P4_noise_0.5,P4_noise_0.5,-14.651,-24.431,-5.18,0.0,0.0
+hapt,3.0,attacker-only (A2-random) choice cost,P4_noise_0.5,P4_noise_0.5,0.0,0.0,0.0,0.0,0.0
+hapt,3.0,attacker-only (A2-random) risk misstatement,P4_noise_0.5,P4_noise_0.5,-54.074,-61.843,-46.49,0.0,0.0
+hapt,5.0,naive (A1-random) choice cost,P4_noise_1.0,P4_noise_1.0,0.0,0.0,0.0,0.0,0.0
+hapt,5.0,naive (A1-random) risk misstatement,P4_noise_1.0,P4_noise_1.0,12.847,3.465,22.042,0.996,0.99
+hapt,5.0,attacker-only (A2-random) choice cost,P3_quantise_4,P4_noise_1.0,0.536,-2.289,3.641,0.64,0.167
+hapt,5.0,attacker-only (A2-random) risk misstatement,P3_quantise_4,P4_noise_1.0,-36.092,-42.264,-29.783,0.0,0.0
+motionsense,3.0,naive (A1-random) choice cost,P4_noise_0.5,P4_noise_0.5,0.0,0.0,0.0,0.0,0.0
+motionsense,3.0,naive (A1-random) risk misstatement,P4_noise_0.5,P4_noise_0.5,-10.636,-19.467,-2.107,0.006,0.001
+motionsense,3.0,attacker-only (A2-random) choice cost,P4_noise_0.5,P4_noise_0.5,0.0,0.0,0.0,0.0,0.0
+motionsense,3.0,attacker-only (A2-random) risk misstatement,P4_noise_0.5,P4_noise_0.5,-38.975,-45.418,-32.515,0.0,0.0
+motionsense,5.0,naive (A1-random) choice cost,P4_noise_1.0,P4_noise_1.0,0.0,0.0,0.0,0.0,0.0
+motionsense,5.0,naive (A1-random) risk misstatement,P4_noise_1.0,P4_noise_1.0,14.57,4.024,24.152,0.996,0.99
+motionsense,5.0,attacker-only (A2-random) choice cost,P3_quantise_4,P4_noise_1.0,0.77,-3.417,4.613,0.652,0.291
+motionsense,5.0,attacker-only (A2-random) risk misstatement,P3_quantise_4,P4_noise_1.0,-23.137,-27.732,-18.469,0.0,0.0
+wisdm_watch,3.0,naive (A1-random) choice cost,P4_noise_0.1,P3_quantise_16,2.241,1.598,2.847,1.0,0.75
+wisdm_watch,3.0,naive (A1-random) risk misstatement,P4_noise_0.1,P3_quantise_16,7.388,4.705,10.107,1.0,1.0
+wisdm_watch,3.0,attacker-only (A2-random) choice cost,P3_quantise_16,P3_quantise_16,0.0,0.0,0.0,0.0,0.0
+wisdm_watch,3.0,attacker-only (A2-random) risk misstatement,P3_quantise_16,P3_quantise_16,-11.647,-13.082,-10.26,0.0,0.0
+wisdm_watch,5.0,naive (A1-random) choice cost,P4_noise_0.1,P3_quantise_16,2.241,1.598,2.847,1.0,0.75
+wisdm_watch,5.0,naive (A1-random) risk misstatement,P4_noise_0.1,P3_quantise_16,7.388,4.705,10.107,1.0,1.0
+wisdm_watch,5.0,attacker-only (A2-random) choice cost,P3_quantise_16,P3_quantise_16,0.0,0.0,0.0,0.0,0.0
+wisdm_watch,5.0,attacker-only (A2-random) risk misstatement,P3_quantise_16,P3_quantise_16,-11.647,-13.082,-10.26,0.0,0.0
+wisdm_watch,,A2-held noise 0.1 - quantise 16,P4_noise_0.1,P3_quantise_16,2.241,1.598,2.847,1.0,0.75

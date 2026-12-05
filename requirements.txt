@@ -1,0 +1,8 @@
+# Analyses (everything under "Rerun the analyses") were run and verified with:
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.8
+# Model training (run_grid.py) ran on Kaggle CPU kernels (default Python image, December 2026);
+# the exact package versions of that image were not logged.
