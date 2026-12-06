@@ -1,6 +1,6 @@
 """Selection-procedure comparison by participant split. EXPLORATORY.
 
-Light: numpy on saved predictions; no training. All results are conditional on the existing fitted models (every
+Light: numpy on the per-participant summary tables (results/confirm/summaries); no training. All results are conditional on the existing fitted models (every
 model was fitted with these participants), so splitting reduces reuse of evaluation outcomes but does not remove all
 optimism.
 
@@ -28,9 +28,7 @@ from __future__ import annotations
 
 import argparse
 import glob
-import io
 import sys
-import zipfile
 from pathlib import Path
 
 import numpy as np
@@ -38,6 +36,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rank_stability as RS  # noqa: E402
+import summaries as S  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1] / "results" / "confirm"
 REG = {"A1-random": ("A1", "random"), "A1-held": ("A1", "heldout"), "A2-random": ("A2", "random"),
@@ -58,46 +57,9 @@ def regime_key(keys, who, sp):
 
 
 def load(ds):
-    files = {}
-    for z in glob.glob(str(ROOT / "*" / "preds_*.zip")):
-        zf = zipfile.ZipFile(z)
-        for n in zf.namelist():
-            if n.startswith(ds + "/") and n.endswith(".npz"):
-                files[n.split("/", 1)[1][:-4]] = (zf, n)
     conds = ["P0_raw"] + [c for c in RS.frozen_conditions() if c.startswith(("P1_", "P3_", "P4_"))]
-    raw = {}
-    subj, labels = set(), set()
-    for c in conds:
-        for s in SEEDS:
-            zf, n = files[f"{c}_s{s}"]          # KeyError = missing prediction file: fail loudly, never skip
-            d = np.load(io.BytesIO(zf.read(n)))
-            raw[(c, s)] = d
-            for w, sp in REG.values():
-                subj |= set(d[regime_key(d.keys(), w, sp) + "|y_true"].tolist())
-            labels |= set(d["activity|lso|y_true"].tolist()) | set(d["activity|lso|y_pred"].tolist())
-    subj = np.array(sorted(subj)); lab = np.array(sorted(labels)); L = len(lab)
-    C = np.zeros((len(conds), len(REG), len(SEEDS), len(subj)))
-    N = np.zeros_like(C)
-    CM = np.zeros((len(conds), len(SEEDS), len(subj), L, L))        # activity confusion per participant
-    afold = np.zeros((len(SEEDS), len(subj)), bool)                  # activity-fold membership per seed
-    for i, c in enumerate(conds):
-        for s in SEEDS:
-            d = raw[(c, s)]
-            for j, (w, sp) in enumerate(REG.values()):
-                k = regime_key(d.keys(), w, sp)
-                yt, yp = d[k + "|y_true"], d[k + "|y_pred"]
-                idx = np.searchsorted(subj, yt)
-                C[i, j, s] = np.bincount(idx, weights=(yt == yp), minlength=len(subj))
-                N[i, j, s] = np.bincount(idx, minlength=len(subj))
-            at, ap, asub = d["activity|lso|y_true"], d["activity|lso|y_pred"], d["activity|lso|subject"]
-            pi = np.searchsorted(subj, asub)
-            ti, qi = np.searchsorted(lab, at), np.searchsorted(lab, ap)
-            np.add.at(CM, (i, s, pi, ti, qi), 1)
-            fold = np.zeros(len(subj), bool); fold[np.unique(pi)] = True
-            if i == 0:
-                afold[s] = fold
-            else:
-                assert (afold[s] == fold).all(), f"{ds}: activity fold differs across protections in seed {s}"
+    subj, C, N = S.reid_counts(ds, conds, REG, SEEDS)
+    _, CM, afold = S.activity_confusion(ds, conds, subj, SEEDS)
     return conds, subj, C, N, CM, afold
 
 
@@ -211,7 +173,7 @@ def main():
     a = ap.parse_args()
     rng = np.random.default_rng(a.seed)
     df = pd.concat([run(ds, a.splits, rng) for ds in DATASETS], ignore_index=True)
-    df.to_csv(ROOT / "selection_procedure_split_rows.csv.gz", index=False)
+    df.to_csv(ROOT / "selection_procedure_split_rows.csv", index=False)
     sm = summarise(df)
     sm.round(3).to_csv(ROOT / "selection_procedure_split.csv", index=False)
     pd.set_option("display.width", 250); pd.set_option("display.max_columns", 40)

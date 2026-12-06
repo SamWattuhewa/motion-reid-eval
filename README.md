@@ -1,6 +1,6 @@
 # motion-reid-eval
 
-Code, saved predictions and analysis outputs for the paper
+Code, per-participant prediction summaries and analysis outputs for the paper
 
 > **Choosing a protection versus estimating its risk: evaluation-regime effects in motion-sensor re-identification**
 > (exploratory replication and extension; manuscript in preparation).
@@ -12,6 +12,7 @@ smartwatch motion data: which release-time protection to choose, and how much id
 
 | Path | Contents |
 |---|---|
+| `code/fetch_data.py` | Downloads the three public datasets, checks them against the study's archives (SHA-256) and unpacks them |
 | `code/loaders.py` | Reads the three public datasets into one format (6-channel accelerometer + gyroscope segments) |
 | `code/protections.py` | The 17 release-time protection settings (downsampling, magnitude only, quantisation, noise, channel subsets, summary features) |
 | `code/pipeline.py` | 2.56 s windows (50% overlap), 123 handcrafted features, splits, random-forest re-identification and activity classifiers |
@@ -21,9 +22,12 @@ smartwatch motion data: which release-time protection to choose, and how much id
 | `code/decision_cost.py` | Decision cost of choosing under each regime, relative to the held-out reference regime |
 | `code/participant_uncertainty.py` | Paired participant-cluster bootstrap (selections held fixed) |
 | `code/selection_procedure_split.py` | Exploratory selection-procedure comparison on 1000 participant half-splits |
+| `code/export_summaries.py`, `code/summaries.py` | Reduce window-level predictions to the per-participant tables, and read them |
 | `tests/test_rank_stability.py` | Synthetic checks of the decision rule |
+| `tests/test_splits.py` | Split integrity: no shared samples between training and test windows in the purged and held-out splits, every test identity enrolled, disjoint activity folds (synthetic data, and the real data when given) |
+| `reproduce_analyses.sh` | One command that reruns the tests and every analysis |
 | `runners/` | The exact Kaggle kernel scripts used, and `run_local.sh` with the same commands for one machine |
-| `results/confirm/` | Grid CSVs and per-window predictions (`preds_*.zip`) for 5 seeds, and every analysis output reported in the paper |
+| `results/confirm/` | Grid CSVs for 5 seeds, every analysis output reported in the paper, and `summaries/` (below) |
 | `results/overlap_control/` | Three-seed non-overlapping-window control |
 
 ## Evaluation regimes
@@ -40,7 +44,8 @@ smartwatch motion data: which release-time protection to choose, and how much id
 
 ## Data
 
-The datasets are public and are not redistributed here. Download them and arrange them as:
+The datasets are public and are not redistributed here. `python code/fetch_data.py data/raw` downloads them,
+checks each archive against the one used in the study and unpacks it as:
 
 ```
 data/raw/motionsense/A_DeviceMotion_data/<activity>_<trial>/sub_<id>.csv
@@ -54,29 +59,45 @@ data/raw/wisdm/wisdm-dataset/raw/watch/{accel,gyro}/data_<id>_{accel,gyro}_watch
 | UCI HAPT (Smartphone-Based Recognition of Human Activities and Postural Transitions) | UCI Machine Learning Repository, dataset 341, doi 10.24432/C54G7M | CC BY 4.0 |
 | WISDM Smartphone and Smartwatch Activity and Biometrics Dataset (watch subset) | UCI Machine Learning Repository, dataset 507, doi 10.24432/C5HK59 | CC BY 4.0 |
 
-## Rerun the analyses (minutes, no training)
+## Per-participant summaries
 
-The saved predictions are enough to reproduce every number in the paper's results section:
+The training runs saved window-level predictions (about 671 MB uncompressed). Every analysis needs only
+per-participant counts, so the repository holds those as plain CSV in `results/confirm/summaries/`
+(written by `code/export_summaries.py`):
 
-```
-pip install -r requirements.txt
-G=$(ls results/confirm/motion-reid-confirm-*/grid_confirm_*.csv)
-python tests/test_rank_stability.py
-python code/rank_stability.py $G > results/confirm/rank_stability_all.txt
-python code/decision_cost.py $G --out results/confirm/decision_cost > results/confirm/decision_cost_all.txt
-python code/participant_uncertainty.py > results/confirm/participant_uncertainty.txt
-python code/selection_procedure_split.py > results/confirm/selection_procedure_split.txt
-```
+- `<dataset>_reid.csv`: condition, seed, attacker (`who`: A1 raw-trained, A2 retrained), split, participant,
+  number of test windows, top-1 correct, top-5 hits, number of recording groups (subject x session x activity;
+  class probabilities averaged within a group) and groups correct.
+- `<dataset>_activity.csv`: activity confusion counts per test participant of each seed's leave-subjects-out fold.
 
-Each command rewrites the corresponding file in `results/confirm/`; with the package versions in
-`requirements.txt` the outputs are byte-identical to the committed ones (checked before release).
-`selection_procedure_split.py` and `participant_uncertainty.py` use the fixed seed 20261205.
+Participant numbers are the datasets' own public pseudonymous identifiers. No sensor data are included.
+
+## Two levels of reproducibility
+
+1. **Analyses (minutes, no training).** Every number in the paper's results is recomputed from the committed grid
+   CSVs and summaries:
+
+   ```
+   pip install -r requirements.txt
+   sh reproduce_analyses.sh
+   git status results/        # expected: no modified files
+   ```
+
+   With the package versions in `requirements.txt` the outputs are byte-identical to the committed ones (checked
+   before release, from a fresh copy of the repository). `selection_procedure_split.py` and
+   `participant_uncertainty.py` use the fixed seed 20261205.
+
+2. **Models (hours, CPU).** Retraining from the raw data repeats the experiments themselves (next section). Tree
+   ensembles are deterministic for fixed seeds and library versions, but the Kaggle image used for the original
+   runs did not log its package versions, so retrained numbers may differ slightly from the committed grid.
 
 ## Rerun the models (hours, CPU)
 
 ```
+python code/fetch_data.py data/raw
 python code/loaders.py data/raw data/processed motionsense hapt wisdm_watch
-sh runners/run_local.sh data/processed
+python tests/test_splits.py data/processed
+sh runners/run_local.sh data/processed      # writes results/rerun/, including results/rerun/summaries/
 ```
 
 `run_grid.py` arguments: `<processed_dir> <out_csv> <dataset> <seeds> [--preds <dir>]`. The original runs used

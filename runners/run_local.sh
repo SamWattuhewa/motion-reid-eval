@@ -9,3 +9,5 @@ python -u code/run_grid.py "$P" "$OUT/grid_confirm_hapt-ms.csv" motionsense 0,1,
 for s in 0 1 2 3 4; do
   python -u code/run_grid.py "$P" "$OUT/grid_confirm_wisdm-s$s.csv" wisdm_watch "$s," --preds "$OUT/preds_wisdm-s$s"
 done
+# reduce the window-level predictions to the per-participant tables the analyses read
+python code/export_summaries.py "$OUT" "$OUT/summaries"

@@ -1,4 +1,4 @@
-"""Participant-cluster uncertainty. Light: numpy on saved predictions, no training.
+"""Participant-cluster uncertainty. Light: numpy on the per-participant summary tables (results/confirm/summaries), no training.
 
 Paired participant-cluster bootstrap: each replicate resamples PARTICIPANTS with replacement and applies the same
 participant weights to every protection, regime and seed, so pairing across protections/regimes is preserved.
@@ -21,12 +21,14 @@ from __future__ import annotations
 
 import argparse
 import glob
-import io
-import zipfile
+import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import summaries as S  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1] / "results" / "confirm"
 REGIMES = {"A1-random": ("A1", "random"), "A2-random": ("A2", "random"), "A2-held": ("A2", "heldout")}
@@ -36,36 +38,7 @@ SEEDS = range(5)
 
 def load_counts(ds: str, conds: list[str]):
     """-> subjects, correct[cond, regime, seed, subj], n[cond, regime, seed, subj] (window counts)."""
-    files = {}
-    for z in glob.glob(str(ROOT / "*" / "preds_*.zip")):
-        zf = zipfile.ZipFile(z)
-        for name in zf.namelist():
-            if name.startswith(ds + "/") and name.endswith(".npz"):
-                files[name.split("/", 1)[1][:-4]] = (zf, name)
-    per = {}
-    subjects = set()
-    for c in conds:
-        for s in SEEDS:
-            zf, name = files[f"{c}_s{s}"]
-            d = np.load(io.BytesIO(zf.read(name)))
-            for r, (who, sp) in REGIMES.items():
-                key = [k for k in {k.rsplit("|", 1)[0] for k in d.keys()} if k.startswith(f"{who}|{sp}")
-                       and (sp != "random" or k == f"{who}|random")]
-                assert len(key) == 1, (c, s, r, key)
-                yt, yp = d[f"{key[0]}|y_true"], d[f"{key[0]}|y_pred"]
-                per[(c, r, s)] = (yt, yt == yp)
-                subjects |= set(np.unique(yt).tolist())
-    subj = np.array(sorted(subjects))
-    C = np.zeros((len(conds), len(REGIMES), len(SEEDS), len(subj)))
-    N = np.zeros_like(C)
-    for i, c in enumerate(conds):
-        for j, r in enumerate(REGIMES):
-            for s in SEEDS:
-                yt, ok = per[(c, r, s)]
-                idx = np.searchsorted(subj, yt)
-                C[i, j, s] = np.bincount(idx, weights=ok, minlength=len(subj))
-                N[i, j, s] = np.bincount(idx, minlength=len(subj))
-    return subj, C, N
+    return S.reid_counts(ds, conds, REGIMES, list(SEEDS))
 
 
 def top1(C, N, W):
