@@ -1,0 +1,9 @@
+h1_crossfit synthetic calibration: sims=400, B=1000 (protocol B=1000), R=100, P=30, 5 seeds, 150 windows/participant/seed
+X_null tuning: E[mean X] by d: [(2.0, np.float64(1.897)), (2.4, np.float64(2.329)), (2.8, np.float64(2.842)), (3.2, np.float64(3.158))] -> d = 2.095
+X_null: true E[mean X]=1.998, E[mean M]=22.143; ties in point runs=47; cost025=0.040 (se 0.010), mis025=1.000 (se 0.000), pass025=0.040 (se 0.010), cost05=0.070 (se 0.013), mis05=1.000 (se 0.000), pass05=0.070 (se 0.013)
+tie: true E[mean X]=1.998, E[mean M]=22.143; ties in point runs=83417; cost025=0.040 (se 0.010), mis025=1.000 (se 0.000), pass025=0.040 (se 0.010), cost05=0.070 (se 0.013), mis05=1.000 (se 0.000), pass05=0.070 (se 0.013)
+M_null: true E[mean X]=0.000, E[mean M]=4.982; ties in point runs=0; cost025=1.000 (se 0.000), mis025=0.025 (se 0.008), pass025=0.025 (se 0.008), cost05=1.000 (se 0.000), mis05=0.055 (se 0.011), pass05=0.055 (se 0.011)
+M_null_het: true E[mean X]=0.000, E[mean M]=4.936; ties in point runs=0; cost025=0.998 (se 0.002), mis025=0.013 (se 0.006), pass025=0.013 (se 0.006), cost05=0.998 (se 0.002), mis05=0.033 (se 0.009), pass05=0.033 (se 0.009)
+power: true E[mean X]=0.000, E[mean M]=9.973; ties in point runs=0; cost025=1.000 (se 0.000), mis025=1.000 (se 0.000), pass025=1.000 (se 0.000), cost05=1.000 (se 0.000), mis05=1.000 (se 0.000), pass05=1.000 (se 0.000)
+R=100 vs R=400 (20 datasets, X_null): max |dX|=0.111, max |dM|=0.000, mean |dX|=0.033
+elapsed 1216 s
