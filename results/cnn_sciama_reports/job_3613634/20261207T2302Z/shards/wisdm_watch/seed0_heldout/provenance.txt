@@ -1,0 +1,3 @@
+job 3613634_21 node gpu02.pri.sciama.icg.port commit 1ed755918dc9f8fde4a55188a1e6b449b693b512 dataset wisdm_watch seed 0 regime heldout
+2026-12-07T21:38:24+00:00
+wall seconds 1638

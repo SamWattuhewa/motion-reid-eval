@@ -1,0 +1,2 @@
+dataset,condition_1,condition_2,compared_rows,reid_identical,activity_identical
+wisdm_watch,P0_raw,P1_downsample_25,1530,True,True

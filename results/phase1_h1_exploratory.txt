@@ -1,0 +1,15 @@
+Phase 1 cross-fitted H1 statistic, RF attacker: EXPLORATORY (protocol s9), computed after the freeze (public commit 3d25a50ded45322f87957fcd6ff1929bf8cb420e) and before any CNN outcome.
+R=100 (seed 20261206), B=1000 (seed 20261207), a_X=0.0125, a_M=0.025; percentile bounds are approximate, model-conditional summaries (calibration did not establish nominal coverage).
+
+== eligible sets: 3-point (primary set)
+hapt: n=30, candidates=8; mean X=-0.099 (fold SD 0.697), upper 0.9875 bound -0.067; mean M=-14.692 (fold SD 5.376), interval [-25.138, -3.627]; share |M|>5 0.965; ties 0; redrawn 0; MISSTATEMENT NOT SHOWN LARGE
+motionsense: n=24, candidates=7; mean X=-0.337 (fold SD 1.352), upper 0.9875 bound -0.299; mean M=-10.666 (fold SD 4.634), interval [-19.757, -1.790]; share |M|>5 0.890; ties 1; redrawn 0; MISSTATEMENT NOT SHOWN LARGE
+wisdm_watch: n=51, candidates=4; mean X=2.242 (fold SD 0.304), upper 0.9875 bound 2.929; mean M=7.393 (fold SD 1.411), interval [4.191, 10.420]; share |M|>5 0.965; ties 0; redrawn 0; BOTH
+descriptive 2-of-3 rule (3-point (primary set)): NOT SUPPORTED (0/3 PASS); exploratory, RF attacker, not the Phase 2 test
+
+== eligible sets: 5-point (descriptive)
+hapt: n=30, candidates=11; mean X=-1.360 (fold SD 1.639), upper 0.9875 bound 1.644; mean M=12.825 (fold SD 4.793), interval [2.708, 22.910]; share |M|>5 0.960; ties 0; redrawn 0; MISSTATEMENT NOT SHOWN LARGE
+motionsense: n=24, candidates=10; mean X=-1.086 (fold SD 1.557), upper 0.9875 bound 1.910; mean M=14.524 (fold SD 4.939), interval [3.129, 24.127]; share |M|>5 0.970; ties 0; redrawn 0; MISSTATEMENT NOT SHOWN LARGE
+wisdm_watch: n=51, candidates=4; mean X=2.242 (fold SD 0.304), upper 0.9875 bound 2.929; mean M=7.393 (fold SD 1.411), interval [4.191, 10.420]; share |M|>5 0.965; ties 0; redrawn 0; BOTH
+descriptive 2-of-3 rule (5-point (descriptive)): NOT SUPPORTED (0/3 PASS); exploratory, RF attacker, not the Phase 2 test
+

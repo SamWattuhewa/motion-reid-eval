@@ -1,0 +1,9 @@
+[
+ {
+  "control": "b3",
+  "dataset": "wisdm_watch",
+  "seeds": "0,1,2",
+  "returncode": 0,
+  "seconds": 13777
+ }
+]

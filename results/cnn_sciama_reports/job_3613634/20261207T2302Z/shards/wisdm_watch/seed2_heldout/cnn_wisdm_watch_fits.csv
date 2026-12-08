@@ -1,0 +1,12 @@
+dataset,who,condition,regime,seed,status,attempts,error,n_fit,n_val,n_val_participants,n_test,n_classes,epochs_run,best_epoch,best_val_top1,seconds,device
+wisdm_watch,A1,P0_raw,heldout,2,ok,1,,68099,11805,51,39952,51,93,78,0.5610334603981364,187.4,cuda
+wisdm_watch,A2,P1_downsample_10,heldout,2,ok,1,,68099,11805,51,39952,51,94,79,0.5634900465904278,182.7,cuda
+wisdm_watch,A2,P1_downsample_5,heldout,2,ok,1,,68099,11805,51,39952,51,98,83,0.5131723845828039,190.1,cuda
+wisdm_watch,A2,P1_downsample_2,heldout,2,ok,1,,68099,11805,51,39952,51,74,59,0.42202456586192294,143.8,cuda
+wisdm_watch,A2,P3_quantise_64,heldout,2,ok,1,,68099,11805,51,39952,51,96,81,0.5473104616687844,186.2,cuda
+wisdm_watch,A2,P3_quantise_16,heldout,2,ok,1,,68099,11805,51,39952,51,67,52,0.4969080897924608,130.5,cuda
+wisdm_watch,A2,P3_quantise_4,heldout,2,ok,1,,68099,11805,51,39952,51,57,42,0.35078356628547225,111.1,cuda
+wisdm_watch,A2,P4_noise_0.1,heldout,2,ok,1,,68099,11805,51,39952,51,94,79,0.5320626853028377,182.5,cuda
+wisdm_watch,A2,P4_noise_0.25,heldout,2,ok,1,,68099,11805,51,39952,51,61,46,0.4531130876747141,118.6,cuda
+wisdm_watch,A2,P4_noise_0.5,heldout,2,ok,1,,68099,11805,51,39952,51,78,63,0.38915713680643793,151.1,cuda
+wisdm_watch,A2,P4_noise_1.0,heldout,2,ok,1,,68099,11805,51,39952,51,67,52,0.2631088521812791,130.1,cuda

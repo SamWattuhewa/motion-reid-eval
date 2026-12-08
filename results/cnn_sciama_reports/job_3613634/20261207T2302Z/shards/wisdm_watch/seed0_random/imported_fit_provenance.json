@@ -1,0 +1,49 @@
+{
+ "imported_from_job": "3613132",
+ "timing_dir": "<lustre>/paperc/results/wisdm-timing-20261207",
+ "key": {
+  "dataset": "wisdm_watch",
+  "seed": 0,
+  "regime": "random",
+  "condition": "P3_quantise_16",
+  "who": "A2"
+ },
+ "fits_sha256": "cf2875ba17a7c5561c865601d475fab19d3e9d77f02b92b7be60786f7dbd7f8d",
+ "participants_sha256": "5a153189e2c9555d8800e4d9d433c7d987db155876de966aa1104d563ae4a6b8",
+ "code_sha256": {
+  "code/run_cnn.py": {
+   "staged_manifest": "a8b3dd125fcc54abea8c14290c7977c7bd5c90e271e8abf55930fed61153868a",
+   "checkout": "136ea786e72cd81b752fe0de55af292526615428d40e778ff768cd45f695f9cd",
+   "lf_normalised": "136ea786e72cd81b752fe0de55af292526615428d40e778ff768cd45f695f9cd",
+   "identical_bytes": false
+  },
+  "code/pipeline.py": {
+   "staged_manifest": "1f3aee7a38053158093d3f6f679192dd84157d01d0dc75cef70ab4de371ea855",
+   "checkout": "1f3aee7a38053158093d3f6f679192dd84157d01d0dc75cef70ab4de371ea855",
+   "lf_normalised": "1f3aee7a38053158093d3f6f679192dd84157d01d0dc75cef70ab4de371ea855",
+   "identical_bytes": true
+  },
+  "code/protections.py": {
+   "staged_manifest": "a485a3701a57381219417caf8bbe0e4461fab3c096bd9d7f4cb50dd0c090180d",
+   "checkout": "a485a3701a57381219417caf8bbe0e4461fab3c096bd9d7f4cb50dd0c090180d",
+   "lf_normalised": "a485a3701a57381219417caf8bbe0e4461fab3c096bd9d7f4cb50dd0c090180d",
+   "identical_bytes": true
+  },
+  "code/loaders.py": {
+   "staged_manifest": "01665bee7c78687d0a371c54600e6e77335c04f60fd3915496ad25df6f972a73",
+   "checkout": "01665bee7c78687d0a371c54600e6e77335c04f60fd3915496ad25df6f972a73",
+   "lf_normalised": "01665bee7c78687d0a371c54600e6e77335c04f60fd3915496ad25df6f972a73",
+   "identical_bytes": true
+  },
+  "code/run_grid.py": {
+   "staged_manifest": "c358973df1d58e312301f32aa9ab3420b74167601b5cf58b568d82602fbb83d7",
+   "checkout": "c358973df1d58e312301f32aa9ab3420b74167601b5cf58b568d82602fbb83d7",
+   "lf_normalised": "c358973df1d58e312301f32aa9ab3420b74167601b5cf58b568d82602fbb83d7",
+   "identical_bytes": true
+  }
+ },
+ "code_identity_rule": "staged bytes = manifest SHA-256; staged and checkout equal after CRLF->LF",
+ "data_sha256": "cd8364fba524b05d09caf0d38d6cafdc8e5cab190e56ad26b2536d532297409e",
+ "environment_checked": true,
+ "decision": "retained as the production fit for this key; decided before any production outcome; not retrained, never replaced or chosen on accuracy (PHASE2_EXECUTION_NOTES.md item 2)"
+}

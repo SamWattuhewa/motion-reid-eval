@@ -1,0 +1,44 @@
+[
+ {
+  "control": "b1",
+  "dataset": "hapt",
+  "seeds": "0,1,2,3,4",
+  "returncode": 0,
+  "seconds": 153
+ },
+ {
+  "control": "b2",
+  "dataset": "hapt",
+  "seeds": "0,1,2,3,4",
+  "returncode": 0,
+  "seconds": 39
+ },
+ {
+  "control": "b3",
+  "dataset": "hapt",
+  "seeds": "0,1,2,3,4",
+  "returncode": 0,
+  "seconds": 523
+ },
+ {
+  "control": "b1",
+  "dataset": "motionsense",
+  "seeds": "0,1,2,3,4",
+  "returncode": 0,
+  "seconds": 279
+ },
+ {
+  "control": "b2",
+  "dataset": "motionsense",
+  "seeds": "0,1,2,3,4",
+  "returncode": 0,
+  "seconds": 185
+ },
+ {
+  "control": "b3",
+  "dataset": "motionsense",
+  "seeds": "0,1,2,3,4",
+  "returncode": 0,
+  "seconds": 1437
+ }
+]

@@ -1,0 +1,25 @@
+dataset,margin,selector,choice,metric,n_candidates,metric_best_point,excess_point,excess_median,excess_lo,excess_hi,p_gt0,p_gt2,agreement
+hapt,3.0,reference (A2-held),P4_noise_0.5,top5,8,P1_downsample_5,0.543,0.554,0.0,4.036,0.643,0.183,0.357
+hapt,3.0,reference (A2-held),P4_noise_0.5,recording,8,P4_noise_0.5,0.0,0.0,0.0,2.599,0.388,0.056,0.612
+hapt,3.0,naive (A1-random),P4_noise_0.5,top5,8,P1_downsample_5,0.543,0.554,0.0,4.036,0.643,0.183,0.357
+hapt,3.0,naive (A1-random),P4_noise_0.5,recording,8,P4_noise_0.5,0.0,0.0,0.0,2.599,0.388,0.056,0.612
+hapt,5.0,reference (A2-held),P4_noise_1.0,top5,11,P1_downsample_2,2.318,2.384,0.0,6.43,0.885,0.576,0.115
+hapt,5.0,reference (A2-held),P4_noise_1.0,recording,11,P4_noise_1.0,0.0,0.0,0.0,3.616,0.394,0.1,0.606
+hapt,5.0,naive (A1-random),P4_noise_1.0,top5,11,P1_downsample_2,2.318,2.384,0.0,6.43,0.885,0.576,0.115
+hapt,5.0,naive (A1-random),P4_noise_1.0,recording,11,P4_noise_1.0,0.0,0.0,0.0,3.616,0.394,0.1,0.606
+motionsense,3.0,reference (A2-held),P4_noise_0.5,top5,7,P3_quantise_16,5.048,5.016,0.332,9.832,0.982,0.889,0.018
+motionsense,3.0,reference (A2-held),P4_noise_0.5,recording,7,P4_noise_0.5,0.0,0.0,0.0,1.528,0.188,0.008,0.812
+motionsense,3.0,naive (A1-random),P4_noise_0.5,top5,7,P3_quantise_16,5.048,5.016,0.332,9.832,0.982,0.889,0.018
+motionsense,3.0,naive (A1-random),P4_noise_0.5,recording,7,P4_noise_0.5,0.0,0.0,0.0,1.528,0.188,0.008,0.812
+motionsense,5.0,reference (A2-held),P4_noise_1.0,top5,10,P3_quantise_16,4.988,5.393,0.321,10.779,0.982,0.909,0.018
+motionsense,5.0,reference (A2-held),P4_noise_1.0,recording,10,P4_noise_1.0,0.0,0.0,0.0,1.111,0.075,0.006,0.925
+motionsense,5.0,naive (A1-random),P4_noise_1.0,top5,10,P3_quantise_16,4.988,5.393,0.321,10.779,0.982,0.909,0.018
+motionsense,5.0,naive (A1-random),P4_noise_1.0,recording,10,P4_noise_1.0,0.0,0.0,0.0,1.111,0.075,0.006,0.925
+wisdm_watch,3.0,reference (A2-held),P3_quantise_16,top5,5,P3_quantise_16,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+wisdm_watch,3.0,reference (A2-held),P3_quantise_16,recording,5,P3_quantise_16,0.0,0.0,0.0,0.0,0.012,0.0,0.988
+wisdm_watch,3.0,naive (A1-random),P4_noise_0.1,top5,5,P3_quantise_16,1.77,1.764,1.237,2.307,1.0,0.206,0.0
+wisdm_watch,3.0,naive (A1-random),P4_noise_0.1,recording,5,P3_quantise_16,1.477,1.424,0.264,2.807,0.987,0.186,0.013
+wisdm_watch,5.0,reference (A2-held),P3_quantise_16,top5,5,P3_quantise_16,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+wisdm_watch,5.0,reference (A2-held),P3_quantise_16,recording,5,P3_quantise_16,0.0,0.0,0.0,0.0,0.012,0.0,0.988
+wisdm_watch,5.0,naive (A1-random),P4_noise_0.1,top5,5,P3_quantise_16,1.77,1.764,1.237,2.307,1.0,0.206,0.0
+wisdm_watch,5.0,naive (A1-random),P4_noise_0.1,recording,5,P3_quantise_16,1.477,1.424,0.264,2.807,0.987,0.186,0.013

@@ -1,0 +1,77 @@
+Step B controls report: DESCRIPTIVE (STEP_B_CONTROLS.md v2); no pass/fail, separate from the frozen Phase 2 decision rule. RF attacker, raw Phase 1 features.
+Fits: 305 ({'b1': 75, 'b2': 20, 'b3': 210}), status {'ok': 305}, retried 0.
+Intervals: paired participant-cluster percentile bootstrap, B=2000, seed 20261208, conditional on the fitted models.
+
+== B1 size-matched control (raw; random-split test windows; percentage points)
+full - subsample: training size and subsampling; subsample - purged: overlap removal plus temporal proximity and distribution differences at matched size and stratum mix (not a pure overlap effect).
+hapt: n=30 participants, removed by preflight [], chance 3.3%
+  top-1: full 94.5, size-matched 89.0, purged 82.3; full-subsample +5.5 [+4.6, +6.5]; subsample-purged +6.7 [+5.8, +7.6]; largest between-draw range within a seed 1.1
+  top-5: full 99.2, size-matched 97.6, purged 95.3; full-subsample +1.6 [+1.3, +1.9]; subsample-purged +2.4 [+1.8, +3.0]; largest between-draw range within a seed 0.8
+  recording: full 99.9, size-matched 98.5, purged 95.2; full-subsample +1.4 [+0.8, +2.1]; subsample-purged +3.4 [+2.3, +4.4]; largest between-draw range within a seed 1.7
+  check: size-matched counts equal purged counts in every stratum, seed and draw: True
+  environment check, full vs Phase 1 A1 random: 150/150 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+  environment check, purged vs Phase 1 A1 random-purged: 150/150 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+motionsense: n=24 participants, removed by preflight [], chance 4.2%
+  top-1: full 97.4, size-matched 95.7, purged 94.0; full-subsample +1.6 [+1.3, +1.9]; subsample-purged +1.8 [+1.4, +2.2]; largest between-draw range within a seed 0.5
+  top-5: full 99.8, size-matched 99.6, purged 99.3; full-subsample +0.2 [+0.1, +0.3]; subsample-purged +0.3 [+0.2, +0.4]; largest between-draw range within a seed 0.2
+  recording: full 99.9, size-matched 99.8, purged 98.9; full-subsample +0.2 [+0.0, +0.4]; subsample-purged +0.8 [+0.4, +1.3]; largest between-draw range within a seed 0.6
+  check: size-matched counts equal purged counts in every stratum, seed and draw: True
+  environment check, full vs Phase 1 A1 random: 120/120 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+  environment check, purged vs Phase 1 A1 random-purged: 120/120 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+wisdm_watch: n=51 participants, removed by preflight [], chance 2.0%
+  top-1: full 80.0, size-matched 75.0, purged 71.4; full-subsample +4.9 [+4.4, +5.4]; subsample-purged +3.7 [+3.2, +4.1]; largest between-draw range within a seed 0.3
+  top-5: full 93.2, size-matched 90.5, purged 88.4; full-subsample +2.7 [+2.3, +3.1]; subsample-purged +2.2 [+1.9, +2.5]; largest between-draw range within a seed 0.2
+  recording: full 99.9, size-matched 99.1, purged 97.4; full-subsample +0.8 [+0.5, +1.2]; subsample-purged +1.7 [+1.2, +2.3]; largest between-draw range within a seed 0.6
+  check: size-matched counts equal purged counts in every stratum, seed and draw: True
+  environment check, full vs Phase 1 A1 random: 255/255 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+  environment check, purged vs Phase 1 A1 random-purged: 255/255 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+
+== B2 within-session temporal-block control (raw; common pool; random minus temporal, percentage points)
+Not a clean random/temporal/session decomposition (test windows, activity coverage and training size differ). Phase 1 session-separated raw results are shown beside, not differenced.
+hapt: pool 30 participants, 432 segments, removed []; temporal arm overlap windows 0, chronology violations 0, segments without windows on both sides 19; random arm share of test windows overlapping training 0.866-0.888 across seeds
+  mean training/test windows: random 3708/1588, temporal 2465/1128
+  top-1: random 95.9, temporal 87.9; random-temporal +8.0 [+5.6, +10.7]; Phase 1 raw session-separated 30.4 (all trials, different data)
+  top-5: random 99.8, temporal 98.2; random-temporal +1.5 [+0.5, +2.9]; Phase 1 raw session-separated 53.6 (all trials, different data)
+  recording: random 100.0, temporal 95.3; random-temporal +4.7 [+1.9, +7.9]; Phase 1 raw session-separated 34.9 (all trials, different data)
+motionsense: pool 24 participants, 360 segments, removed []; temporal arm overlap windows 0, chronology violations 0, segments without windows on both sides 2; random arm share of test windows overlapping training 0.903-0.907 across seeds
+  mean training/test windows: random 15078/6461, temporal 13463/6646
+  top-1: random 97.4, temporal 89.7; random-temporal +7.6 [+4.6, +10.6]; Phase 1 raw session-separated 53.1 (all trials, different data)
+  top-5: random 99.8, temporal 97.7; random-temporal +2.1 [+0.6, +3.7]; Phase 1 raw session-separated 79.4 (all trials, different data)
+  recording: random 99.9, temporal 95.6; random-temporal +4.4 [+2.2, +6.7]; Phase 1 raw session-separated 71.9 (all trials, different data)
+
+== B3 training-only versus transductive scaling (A2-held; percentage points, training-only minus transductive)
+Utility is not recomputed: the candidate comparison is a fixed-set risk sensitivity within the Phase 1 3-point eligible set, not a newly validated utility-constrained choice. Downsample candidates do not use the scale and keep their Phase 1 values in both arms. Risk = seed-mean pooled top-1; ties by the frozen order.
+hapt: n=30, held-out kind session, training-only scale support 372,224 of 748,406 samples
+  P3_quantise_64: transductive 29.9, training-only 29.7; top-1 -0.2 [-0.8, +0.4]; top-5 +0.2 [-0.5, +0.8]; recording -0.5 [-1.4, +0.3]
+  P3_quantise_16: transductive 28.2, training-only 28.1; top-1 -0.1 [-1.9, +2.0]; top-5 -0.3 [-3.0, +2.0]; recording +1.8 [-1.1, +4.7]
+  P3_quantise_4: transductive 24.2, training-only 24.4; top-1 +0.3 [-1.1, +2.0]; top-5 -1.2 [-3.1, +0.7]; recording -2.7 [-6.2, +0.7]
+  P4_noise_0.1: transductive 28.8, training-only 28.7; top-1 -0.1 [-0.3, +0.1]; top-5 -0.3 [-0.9, +0.2]; recording -0.3 [-0.8, +0.0]
+  P4_noise_0.25: transductive 27.6, training-only 27.7; top-1 +0.2 [+0.0, +0.4]; top-5 +0.1 [-0.2, +0.4]; recording +0.0 [-0.6, +0.6]
+  P4_noise_0.5: transductive 26.2, training-only 26.1; top-1 -0.1 [-0.3, +0.1]; top-5 +0.2 [-0.3, +0.6]; recording +0.3 [-0.2, +1.0]
+  P4_noise_1.0: transductive 23.6, training-only 24.0; top-1 +0.4 [+0.1, +0.7]; top-5 +0.0 [-0.4, +0.4]; recording +0.3 [-0.2, +0.9]
+  risk-minimising eligible candidate, transductive: P4_noise_0.5 (26.2% top-1)
+  risk-minimising eligible candidate, training_only: P4_noise_0.5 (26.1% top-1)
+  environment check, transductive vs Phase 1 A2 heldout: 1050/1050 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+motionsense: n=24, held-out kind session, training-only scale support 1,074,880 of 1,412,865 samples
+  P3_quantise_64: transductive 51.0, training-only 51.0; top-1 -0.0 [-0.8, +0.7]; top-5 -0.1 [-0.6, +0.3]; recording +0.4 [-0.3, +1.4]
+  P3_quantise_16: transductive 50.5, training-only 48.8; top-1 -1.7 [-4.2, +0.2]; top-5 +5.4 [+0.6, +10.9]; recording -3.1 [-6.0, -0.4]
+  P3_quantise_4: transductive 44.9, training-only 44.9; top-1 +0.0 [-0.5, +0.6]; top-5 -0.6 [-1.2, -0.0]; recording +0.8 [-1.5, +3.3]
+  P4_noise_0.1: transductive 50.6, training-only 50.7; top-1 +0.1 [-0.2, +0.4]; top-5 +0.2 [-0.3, +0.6]; recording +0.3 [+0.0, +0.8]
+  P4_noise_0.25: transductive 49.9, training-only 49.8; top-1 -0.1 [-0.3, +0.2]; top-5 +0.4 [-0.2, +1.2]; recording -0.3 [-1.1, +0.4]
+  P4_noise_0.5: transductive 48.2, training-only 48.6; top-1 +0.4 [+0.0, +0.8]; top-5 +0.1 [-0.4, +0.5]; recording +1.0 [+0.1, +1.8]
+  P4_noise_1.0: transductive 44.1, training-only 44.3; top-1 +0.2 [-0.1, +0.5]; top-5 -0.1 [-0.4, +0.3]; recording +0.3 [-0.1, +0.8]
+  risk-minimising eligible candidate, transductive: P4_noise_0.5 (48.2% top-1)
+  risk-minimising eligible candidate, training_only: P4_noise_0.5 (48.6% top-1)
+  environment check, transductive vs Phase 1 A2 heldout: 840/840 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+wisdm_watch: n=51, held-out kind temporal, training-only scale support 2,123,761 of 3,265,189 samples
+  P3_quantise_64: transductive 64.7, training-only 64.8; top-1 +0.2 [-0.0, +0.3]; top-5 -0.0 [-0.2, +0.1]; recording +0.3 [-0.2, +0.8]
+  P3_quantise_16: transductive 59.6, training-only 59.7; top-1 +0.1 [-0.1, +0.2]; top-5 -0.1 [-0.3, +0.0]; recording +0.4 [-0.2, +1.1]
+  P3_quantise_4: transductive 42.5, training-only 42.4; top-1 -0.1 [-0.3, +0.1]; top-5 +0.0 [-0.3, +0.3]; recording -0.7 [-1.8, +0.5]
+  P4_noise_0.1: transductive 61.8, training-only 61.9; top-1 +0.1 [-0.0, +0.1]; top-5 -0.1 [-0.2, +0.0]; recording -0.0 [-0.3, +0.3]
+  P4_noise_0.25: transductive 55.2, training-only 55.2; top-1 -0.0 [-0.2, +0.1]; top-5 +0.0 [-0.1, +0.1]; recording +0.3 [-0.1, +0.6]
+  P4_noise_0.5: transductive 45.6, training-only 45.7; top-1 +0.0 [-0.1, +0.2]; top-5 +0.1 [-0.0, +0.2]; recording +0.3 [-0.2, +0.8]
+  P4_noise_1.0: transductive 31.9, training-only 32.0; top-1 +0.0 [-0.1, +0.1]; top-5 -0.1 [-0.2, +0.1]; recording +0.0 [-0.4, +0.5]
+  risk-minimising eligible candidate, transductive: P3_quantise_16 (59.6% top-1)
+  risk-minimising eligible candidate, training_only: P3_quantise_16 (59.7% top-1)
+  environment check, transductive vs Phase 1 A2 heldout: 1785/1785 participant rows matched, test windows identical True, identical top-1 counts 1.000 of rows, pooled top-1 difference +0.00 pp
+

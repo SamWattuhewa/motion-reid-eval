@@ -1,0 +1,3671 @@
+{
+ "control": "b2",
+ "dataset": "hapt",
+ "pool_segments_before": 432,
+ "pool_segments": 432,
+ "removed_participants": [],
+ "n_pool": 30,
+ "temporal": {
+  "overlap_windows": 0,
+  "chronology_violations": 0,
+  "coverage": {
+   "per_participant": {
+    "1": {
+     "train_windows": 78,
+     "test_windows": 34,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "2": {
+     "train_windows": 73,
+     "test_windows": 30,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "3": {
+     "train_windows": 81,
+     "test_windows": 36,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "4": {
+     "train_windows": 74,
+     "test_windows": 34,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "5": {
+     "train_windows": 72,
+     "test_windows": 30,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "6": {
+     "train_windows": 76,
+     "test_windows": 35,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "7": {
+     "train_windows": 71,
+     "test_windows": 33,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "8": {
+     "train_windows": 55,
+     "test_windows": 25,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "9": {
+     "train_windows": 58,
+     "test_windows": 26,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "10": {
+     "train_windows": 65,
+     "test_windows": 26,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "11": {
+     "train_windows": 65,
+     "test_windows": 32,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "12": {
+     "train_windows": 75,
+     "test_windows": 32,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "13": {
+     "train_windows": 81,
+     "test_windows": 36,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "14": {
+     "train_windows": 72,
+     "test_windows": 33,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "15": {
+     "train_windows": 76,
+     "test_windows": 34,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "16": {
+     "train_windows": 83,
+     "test_windows": 41,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "17": {
+     "train_windows": 97,
+     "test_windows": 43,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "18": {
+     "train_windows": 97,
+     "test_windows": 45,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "19": {
+     "train_windows": 90,
+     "test_windows": 44,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "20": {
+     "train_windows": 86,
+     "test_windows": 40,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "21": {
+     "train_windows": 107,
+     "test_windows": 52,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "22": {
+     "train_windows": 75,
+     "test_windows": 33,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "23": {
+     "train_windows": 89,
+     "test_windows": 44,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "24": {
+     "train_windows": 92,
+     "test_windows": 43,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "25": {
+     "train_windows": 104,
+     "test_windows": 48,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "26": {
+     "train_windows": 96,
+     "test_windows": 48,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "27": {
+     "train_windows": 90,
+     "test_windows": 41,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "28": {
+     "train_windows": 103,
+     "test_windows": 47,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "29": {
+     "train_windows": 79,
+     "test_windows": 38,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    },
+    "30": {
+     "train_windows": 105,
+     "test_windows": 45,
+     "train_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ],
+     "test_activities": [
+      "dws",
+      "lay",
+      "sit",
+      "std",
+      "ups",
+      "walk"
+     ]
+    }
+   },
+   "segments": 432,
+   "segments_with_both_sides": 413,
+   "segments_without_both_sides": 19
+  }
+ },
+ "random": {
+  "0": {
+   "overlap_share": 0.8658690176322418,
+   "coverage": {
+    "per_participant": {
+     "1": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "2": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "3": {
+      "train_windows": 124,
+      "test_windows": 53,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "4": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "5": {
+      "train_windows": 111,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "6": {
+      "train_windows": 117,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "7": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "8": {
+      "train_windows": 96,
+      "test_windows": 41,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "9": {
+      "train_windows": 104,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "10": {
+      "train_windows": 103,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "11": {
+      "train_windows": 109,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "12": {
+      "train_windows": 113,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "13": {
+      "train_windows": 121,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "14": {
+      "train_windows": 112,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "15": {
+      "train_windows": 115,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "16": {
+      "train_windows": 125,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "17": {
+      "train_windows": 137,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "18": {
+      "train_windows": 139,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "19": {
+      "train_windows": 133,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "20": {
+      "train_windows": 127,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "21": {
+      "train_windows": 151,
+      "test_windows": 64,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "22": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "23": {
+      "train_windows": 132,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "24": {
+      "train_windows": 134,
+      "test_windows": 58,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "25": {
+      "train_windows": 146,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "26": {
+      "train_windows": 140,
+      "test_windows": 60,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "27": {
+      "train_windows": 131,
+      "test_windows": 56,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "28": {
+      "train_windows": 146,
+      "test_windows": 63,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "29": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "30": {
+      "train_windows": 144,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     }
+    },
+    "segments": 432,
+    "segments_with_both_sides": 420,
+    "segments_without_both_sides": 12
+   }
+  },
+  "1": {
+   "overlap_share": 0.871536523929471,
+   "coverage": {
+    "per_participant": {
+     "1": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "2": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "3": {
+      "train_windows": 124,
+      "test_windows": 53,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "4": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "5": {
+      "train_windows": 111,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "6": {
+      "train_windows": 117,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "7": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "8": {
+      "train_windows": 96,
+      "test_windows": 41,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "9": {
+      "train_windows": 104,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "10": {
+      "train_windows": 103,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "11": {
+      "train_windows": 109,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "12": {
+      "train_windows": 113,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "13": {
+      "train_windows": 121,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "14": {
+      "train_windows": 112,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "15": {
+      "train_windows": 115,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "16": {
+      "train_windows": 125,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "17": {
+      "train_windows": 137,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "18": {
+      "train_windows": 139,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "19": {
+      "train_windows": 133,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "20": {
+      "train_windows": 127,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "21": {
+      "train_windows": 151,
+      "test_windows": 64,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "22": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "23": {
+      "train_windows": 132,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "24": {
+      "train_windows": 134,
+      "test_windows": 58,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "25": {
+      "train_windows": 146,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "26": {
+      "train_windows": 140,
+      "test_windows": 60,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "27": {
+      "train_windows": 131,
+      "test_windows": 56,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "28": {
+      "train_windows": 146,
+      "test_windows": 63,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "29": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "30": {
+      "train_windows": 144,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     }
+    },
+    "segments": 432,
+    "segments_with_both_sides": 415,
+    "segments_without_both_sides": 17
+   }
+  },
+  "2": {
+   "overlap_share": 0.8822418136020151,
+   "coverage": {
+    "per_participant": {
+     "1": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "2": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "3": {
+      "train_windows": 124,
+      "test_windows": 53,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "4": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "5": {
+      "train_windows": 111,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "6": {
+      "train_windows": 117,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "7": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "8": {
+      "train_windows": 96,
+      "test_windows": 41,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "9": {
+      "train_windows": 104,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "10": {
+      "train_windows": 103,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "11": {
+      "train_windows": 109,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "12": {
+      "train_windows": 113,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "13": {
+      "train_windows": 121,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "14": {
+      "train_windows": 112,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "15": {
+      "train_windows": 115,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "16": {
+      "train_windows": 125,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "17": {
+      "train_windows": 137,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "18": {
+      "train_windows": 139,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "19": {
+      "train_windows": 133,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "20": {
+      "train_windows": 127,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "21": {
+      "train_windows": 151,
+      "test_windows": 64,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "22": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "23": {
+      "train_windows": 132,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "24": {
+      "train_windows": 134,
+      "test_windows": 58,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "25": {
+      "train_windows": 146,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "26": {
+      "train_windows": 140,
+      "test_windows": 60,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "27": {
+      "train_windows": 131,
+      "test_windows": 56,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "28": {
+      "train_windows": 146,
+      "test_windows": 63,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "29": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "30": {
+      "train_windows": 144,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     }
+    },
+    "segments": 432,
+    "segments_with_both_sides": 419,
+    "segments_without_both_sides": 13
+   }
+  },
+  "3": {
+   "overlap_share": 0.878463476070529,
+   "coverage": {
+    "per_participant": {
+     "1": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "2": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "3": {
+      "train_windows": 124,
+      "test_windows": 53,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "4": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "5": {
+      "train_windows": 111,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "6": {
+      "train_windows": 117,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "7": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "8": {
+      "train_windows": 96,
+      "test_windows": 41,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "9": {
+      "train_windows": 104,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "10": {
+      "train_windows": 103,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "11": {
+      "train_windows": 109,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "12": {
+      "train_windows": 113,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "13": {
+      "train_windows": 121,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "14": {
+      "train_windows": 112,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "15": {
+      "train_windows": 115,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "16": {
+      "train_windows": 125,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "17": {
+      "train_windows": 137,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "18": {
+      "train_windows": 139,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "19": {
+      "train_windows": 133,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "20": {
+      "train_windows": 127,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "21": {
+      "train_windows": 151,
+      "test_windows": 64,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "22": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "23": {
+      "train_windows": 132,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "24": {
+      "train_windows": 134,
+      "test_windows": 58,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "25": {
+      "train_windows": 146,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "26": {
+      "train_windows": 140,
+      "test_windows": 60,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "27": {
+      "train_windows": 131,
+      "test_windows": 56,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "28": {
+      "train_windows": 146,
+      "test_windows": 63,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "29": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "30": {
+      "train_windows": 144,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     }
+    },
+    "segments": 432,
+    "segments_with_both_sides": 412,
+    "segments_without_both_sides": 20
+   }
+  },
+  "4": {
+   "overlap_share": 0.8879093198992444,
+   "coverage": {
+    "per_participant": {
+     "1": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "2": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "3": {
+      "train_windows": 124,
+      "test_windows": 53,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "4": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "5": {
+      "train_windows": 111,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "6": {
+      "train_windows": 117,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "7": {
+      "train_windows": 111,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "8": {
+      "train_windows": 96,
+      "test_windows": 41,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "9": {
+      "train_windows": 104,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "10": {
+      "train_windows": 103,
+      "test_windows": 44,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "11": {
+      "train_windows": 109,
+      "test_windows": 47,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "12": {
+      "train_windows": 113,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "13": {
+      "train_windows": 121,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "14": {
+      "train_windows": 112,
+      "test_windows": 48,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "15": {
+      "train_windows": 115,
+      "test_windows": 50,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "16": {
+      "train_windows": 125,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "17": {
+      "train_windows": 137,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "18": {
+      "train_windows": 139,
+      "test_windows": 59,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "19": {
+      "train_windows": 133,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "20": {
+      "train_windows": 127,
+      "test_windows": 54,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "21": {
+      "train_windows": 151,
+      "test_windows": 64,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "22": {
+      "train_windows": 115,
+      "test_windows": 49,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "23": {
+      "train_windows": 132,
+      "test_windows": 57,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "24": {
+      "train_windows": 134,
+      "test_windows": 58,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "25": {
+      "train_windows": 146,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "26": {
+      "train_windows": 140,
+      "test_windows": 60,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "27": {
+      "train_windows": 131,
+      "test_windows": 56,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "28": {
+      "train_windows": 146,
+      "test_windows": 63,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "29": {
+      "train_windows": 123,
+      "test_windows": 52,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     },
+     "30": {
+      "train_windows": 144,
+      "test_windows": 62,
+      "train_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ],
+      "test_activities": [
+       "dws",
+       "lay",
+       "sit",
+       "std",
+       "ups",
+       "walk"
+      ]
+     }
+    },
+    "segments": 432,
+    "segments_with_both_sides": 409,
+    "segments_without_both_sides": 23
+   }
+  }
+ },
+ "pool_rule": "each participant's lowest-numbered experiment; assumed to be the first trial (belt placement), stated as an assumption"
+}

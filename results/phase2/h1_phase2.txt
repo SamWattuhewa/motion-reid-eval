@@ -1,0 +1,15 @@
+Phase 2 H1, CNN attack pipeline (PHASE2_PROTOCOL.md FROZEN v2, public commit 3d25a50ded45322f87957fcd6ff1929bf8cb420e; execution notes PHASE2_EXECUTION_NOTES.md).
+R=100 (seed 20261206), B=1000 (seed 20261207), a_X=0.0125, a_M=0.025 (per-dataset level 0.025); descriptive count at a=0.05.
+The 2-of-3 rule is a prespecified DESCRIPTIVE decision rule; no formal 5% error-control claim. Bootstrap bounds are approximate, model-conditional summaries. Not meeting the rule means the prespecified pattern was not demonstrated, not that it is absent.
+
+== eligible sets: 3-point (primary)
+hapt: n=30, candidates=8; mean X=0.083 (fold SD 1.158), upper 0.9875 bound 2.077; mean M=-30.707 (fold SD 5.377), 97.5% interval [-39.677, -20.853]; share |M|>5 1.000; ties 0; redrawn 0; COST NOT SHOWN SMALL; at 0.05: PASS
+motionsense: n=24, candidates=7; mean X=-0.388 (fold SD 0.704), upper 0.9875 bound 2.198; mean M=-21.576 (fold SD 2.854), 97.5% interval [-27.807, -14.665]; share |M|>5 1.000; ties 0; redrawn 0; COST NOT SHOWN SMALL; at 0.05: PASS
+wisdm_watch: n=51, candidates=4; mean X=0.000 (fold SD 0.000), upper 0.9875 bound 0.057; mean M=-2.050 (fold SD 1.078), 97.5% interval [-4.005, 0.221]; share |M|>5 0.005; ties 0; redrawn 0; MISSTATEMENT NOT SHOWN LARGE; at 0.05: MISSTATEMENT NOT SHOWN LARGE
+Descriptive 2-of-3 rule at per-dataset level 0.025: NOT SUPPORTED (0/3 PASS, 0 incomplete); descriptive count at 0.05: 2/3 PASS
+
+== eligible sets: 5-point (descriptive, no verdict)
+hapt: n=30, candidates=11; mean X=-0.185 (fold SD 2.051), upper 0.9875 bound 2.410; mean M=-15.062 (fold SD 3.773), 97.5% interval [-23.849, -5.765]; share |M|>5 1.000; ties 0; redrawn 0; COST NOT SHOWN SMALL; at 0.05: PASS
+motionsense: n=24, candidates=10; mean X=-1.096 (fold SD 1.732), upper 0.9875 bound 2.598; mean M=1.157 (fold SD 3.355), 97.5% interval [-6.341, 8.485]; share |M|>5 0.180; ties 0; redrawn 0; BOTH; at 0.05: MISSTATEMENT NOT SHOWN LARGE
+wisdm_watch: n=51, candidates=4; mean X=0.000 (fold SD 0.000), upper 0.9875 bound 0.057; mean M=-2.050 (fold SD 1.078), 97.5% interval [-4.005, 0.221]; share |M|>5 0.005; ties 0; redrawn 0; MISSTATEMENT NOT SHOWN LARGE; at 0.05: MISSTATEMENT NOT SHOWN LARGE
+

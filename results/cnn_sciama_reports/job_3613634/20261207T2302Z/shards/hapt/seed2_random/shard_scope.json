@@ -1,0 +1,14 @@
+{
+  "dataset": "hapt",
+  "seeds": [
+    2
+  ],
+  "regimes": [
+    "random"
+  ],
+  "conditions": null,
+  "attackers": [
+    "A1",
+    "A2"
+  ]
+}

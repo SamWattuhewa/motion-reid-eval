@@ -1,0 +1,14 @@
+{
+  "dataset": "wisdm_watch",
+  "seeds": [
+    1
+  ],
+  "regimes": [
+    "random"
+  ],
+  "conditions": null,
+  "attackers": [
+    "A1",
+    "A2"
+  ]
+}

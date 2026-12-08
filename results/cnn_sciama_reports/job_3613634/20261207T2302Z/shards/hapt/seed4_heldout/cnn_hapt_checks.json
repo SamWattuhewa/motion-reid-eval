@@ -1,0 +1,40 @@
+{
+ "dataset": "hapt",
+ "torch": "2.15.0+cu132",
+ "cuda": true,
+ "seeds": [
+  4
+ ],
+ "regimes": [
+  "heldout"
+ ],
+ "fs": 50.0,
+ "window_len": 128,
+ "noop": {
+  "P1_downsample_25": false,
+  "P1_downsample_10": false,
+  "P1_downsample_5": false,
+  "P1_downsample_2": false,
+  "P3_quantise_64": false,
+  "P3_quantise_16": false,
+  "P3_quantise_4": false,
+  "P4_noise_0.1": false,
+  "P4_noise_0.25": false,
+  "P4_noise_0.5": false,
+  "P4_noise_1.0": false
+ },
+ "seed_checks": {
+  "4": {
+   "heldout": {
+    "n_fit": 4156,
+    "n_val": 791,
+    "n_dropped": 431,
+    "val_participants": 30,
+    "no_val_participants": []
+   }
+  }
+ },
+ "removed_participants": [],
+ "n_participants": 30,
+ "chance": 0.03333333333333333
+}

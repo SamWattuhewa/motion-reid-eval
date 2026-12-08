@@ -1,0 +1,3 @@
+job 3613634_34 node gpu02.pri.sciama.icg.port commit 1ed755918dc9f8fde4a55188a1e6b449b693b512 dataset pamap2 seed 2 regime random
+2026-12-07T22:41:58+00:00
+wall seconds 401

@@ -1,0 +1,6 @@
+hapt: 120 fit rows (120 ok, 0 terminal failures after the frozen retry budget), 6900 participant rows; COMPLETE
+motionsense: 120 fit rows (120 ok, 0 terminal failures after the frozen retry budget), 5520 participant rows; COMPLETE
+wisdm_watch: 110 fit rows (110 ok, 0 terminal failures after the frozen retry budget), 10710 participant rows; COMPLETE
+  imported fit: seed 0 random: {'dataset': 'wisdm_watch', 'seed': 0, 'regime': 'random', 'condition': 'P3_quantise_16', 'who': 'A2'}
+pamap2: 120 fit rows (120 ok, 0 terminal failures after the frozen retry budget), 2070 participant rows; COMPLETE
+mhealth: 120 fit rows (120 ok, 0 terminal failures after the frozen retry budget), 2300 participant rows; COMPLETE

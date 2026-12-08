@@ -1,0 +1,17 @@
+<lustre>/envs/paperc/lib/python3.11/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+<lustre>/Barin/projects/research-publications/C-motion-reidentification/release/motion-reid-eval/code/run_cnn.py:224: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  tot += float(loss) * len(b)
+cnn pamap2 A1 P0_raw heldout seed0: ok epochs 62 best 47 val 0.7586206896551724 (17.3s)
+cnn pamap2 A2 P1_downsample_25 heldout seed0: ok epochs 71 best 56 val 0.7637931034482759 (16.5s)
+cnn pamap2 A2 P1_downsample_10 heldout seed0: ok epochs 90 best 75 val 0.7758620689655172 (20.8s)
+cnn pamap2 A2 P1_downsample_5 heldout seed0: ok epochs 89 best 74 val 0.7698275862068965 (20.6s)
+cnn pamap2 A2 P1_downsample_2 heldout seed0: ok epochs 100 best 93 val 0.7137931034482758 (23.1s)
+cnn pamap2 A2 P3_quantise_64 heldout seed0: ok epochs 88 best 73 val 0.7663793103448275 (20.4s)
+cnn pamap2 A2 P3_quantise_16 heldout seed0: ok epochs 46 best 31 val 0.7034482758620689 (10.8s)
+cnn pamap2 A2 P3_quantise_4 heldout seed0: ok epochs 75 best 60 val 0.521551724137931 (17.4s)
+cnn pamap2 A2 P4_noise_0.1 heldout seed0: ok epochs 100 best 85 val 0.7637931034482759 (23.2s)
+cnn pamap2 A2 P4_noise_0.25 heldout seed0: ok epochs 70 best 55 val 0.7232758620689655 (16.2s)
+cnn pamap2 A2 P4_noise_0.5 heldout seed0: ok epochs 82 best 67 val 0.6310344827586207 (19.0s)
+cnn pamap2 A2 P4_noise_1.0 heldout seed0: ok epochs 75 best 60 val 0.4939655172413793 (17.4s)

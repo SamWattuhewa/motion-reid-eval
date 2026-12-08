@@ -1,0 +1,36 @@
+{
+ "pamap2": {
+  "3": [
+   "P1_downsample_25",
+   "P3_quantise_64",
+   "P4_noise_0.1"
+  ],
+  "5": [
+   "P1_downsample_25",
+   "P3_quantise_64",
+   "P3_quantise_16",
+   "P3_quantise_4",
+   "P4_noise_0.1",
+   "P4_noise_0.25"
+  ]
+ },
+ "mhealth": {
+  "3": [
+   "P1_downsample_25",
+   "P1_downsample_10",
+   "P1_downsample_5",
+   "P3_quantise_64",
+   "P3_quantise_16",
+   "P4_noise_0.1"
+  ],
+  "5": [
+   "P1_downsample_25",
+   "P1_downsample_10",
+   "P1_downsample_5",
+   "P3_quantise_64",
+   "P3_quantise_16",
+   "P4_noise_0.1",
+   "P4_noise_0.25"
+  ]
+ }
+}

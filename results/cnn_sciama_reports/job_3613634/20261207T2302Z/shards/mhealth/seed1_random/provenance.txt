@@ -1,0 +1,3 @@
+job 3613634_42 node gpu02.pri.sciama.icg.port commit 1ed755918dc9f8fde4a55188a1e6b449b693b512 dataset mhealth seed 1 regime random
+2026-12-07T22:52:20+00:00
+wall seconds 118

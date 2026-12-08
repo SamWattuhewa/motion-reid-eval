@@ -1,0 +1,24 @@
+{
+  "job_id": "3613132",
+  "source_commit_verified_later": "e063d9cb5bc48fd37a0ef0f3ee352f399a6123c5",
+  "provenance_note": "Job launched from SHA-256-identified staged source before this commit was created; matching source subsequently committed.",
+  "fit_timings": [
+    {
+      "dataset": "wisdm_watch",
+      "who": "A2",
+      "condition": "P3_quantise_16",
+      "regime": "random",
+      "seed": "0",
+      "attempts": "1",
+      "status": "ok",
+      "epochs_run": "93",
+      "seconds": "198.2",
+      "n_fit": "74001",
+      "n_val": "13062",
+      "n_test": "37328",
+      "n_classes": "51",
+      "device": "cuda"
+    }
+  ],
+  "test_outcomes_inspected": false
+}

@@ -1,4 +1,4 @@
-"""Download the three public datasets, check them against the archives used in the study, and unpack them into
+"""Download the public datasets (three core, plus PAMAP2 and MHEALTH for Phase 2), check them against the archives used in the study, and unpack them into
 the layout code/loaders.py expects. Usage: python code/fetch_data.py [data/raw]
 
 Checksums (SHA-256) are those of the archives downloaded for this study on 2026-12-03. If a provider repackages an
@@ -28,6 +28,15 @@ DATASETS = {
         url="https://github.com/mmalekzadeh/motion-sense/raw/master/data/A_DeviceMotion_data.zip",
         file="A_DeviceMotion_data.zip", sha256="bc632abddbb1e92db31daa7b740710bc8f756f90febe385e6f1dc32ff8d92285",
         check=("A_DeviceMotion_data", "*/*.csv", 360)),
+    # Phase 2 additional datasets (descriptive); archives downloaded for this study 2026-12-03, CC BY 4.0
+    "pamap2": dict(
+        url="https://archive.ics.uci.edu/static/public/231/pamap2+physical+activity+monitoring.zip",
+        file="pamap2.zip", sha256="76b3580bd5a804121f507717cb498c66a312ef5c774f4a78ac470e6558add352",
+        inner="PAMAP2_Dataset.zip", check=("PAMAP2_Dataset", "*/*.dat", 14)),
+    "mhealth": dict(
+        url="https://archive.ics.uci.edu/static/public/319/mhealth+dataset.zip",
+        file="mhealth.zip", sha256="16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0",
+        check=("MHEALTHDATASET", "mHealth_subject*.log", 10)),
 }
 
 

@@ -1,0 +1,37 @@
+dataset,margin,regime,group,splits,same_choice,excess_median,excess_p2_5,excess_p97_5,P_excess_gt2,misstatement_median
+hapt,3.0,A1-held,kept,960,0.657,0.0,-2.669,3.09,0.068,9.149
+hapt,3.0,A1-held,excluded by strict rule,36,0.472,0.0,-2.636,3.616,0.111,6.505
+hapt,3.0,A1-random,kept,960,0.83,0.0,-3.947,0.0,0.0,-20.429
+hapt,3.0,A1-random,excluded by strict rule,36,0.722,0.0,-2.59,0.0,0.0,-29.885
+hapt,3.0,A2-random,kept,960,0.694,0.0,-3.843,1.119,0.015,-53.701
+hapt,3.0,A2-random,excluded by strict rule,36,0.694,0.0,-1.269,1.291,0.028,-55.19
+hapt,5.0,A1-held,kept,960,0.799,0.0,-4.748,1.629,0.022,14.151
+hapt,5.0,A1-held,excluded by strict rule,36,0.778,0.0,-4.214,3.438,0.083,10.49
+hapt,5.0,A1-random,kept,960,0.795,0.0,-5.126,0.0,0.0,5.224
+hapt,5.0,A1-random,excluded by strict rule,36,0.889,0.0,-4.214,0.076,0.0,-10.495
+hapt,5.0,A2-random,kept,960,0.733,0.0,-5.11,0.879,0.007,-41.3
+hapt,5.0,A2-random,excluded by strict rule,36,0.722,0.0,-4.214,0.415,0.0,-47.963
+motionsense,3.0,A1-held,kept,819,0.641,0.0,-5.89,2.939,0.057,9.756
+motionsense,3.0,A1-held,excluded by strict rule,168,0.673,0.0,-4.748,2.678,0.048,8.586
+motionsense,3.0,A1-random,kept,819,0.8,0.0,-6.003,0.0,0.0,-9.766
+motionsense,3.0,A1-random,excluded by strict rule,168,0.851,0.0,-5.333,0.0,0.0,-10.743
+motionsense,3.0,A2-random,kept,819,0.812,0.0,-6.003,0.0,0.004,-38.338
+motionsense,3.0,A2-random,excluded by strict rule,168,0.81,0.0,-5.333,0.952,0.006,-37.655
+motionsense,5.0,A1-held,kept,819,0.745,0.0,-5.038,2.522,0.032,15.677
+motionsense,5.0,A1-held,excluded by strict rule,168,0.786,0.0,-5.006,2.767,0.042,13.986
+motionsense,5.0,A1-random,kept,819,0.83,0.0,-5.188,0.0,0.004,8.871
+motionsense,5.0,A1-random,excluded by strict rule,168,0.857,0.0,-6.737,0.838,0.006,-0.242
+motionsense,5.0,A2-random,kept,819,0.807,0.0,-4.68,1.344,0.004,-34.257
+motionsense,5.0,A2-random,excluded by strict rule,168,0.851,0.0,-6.737,0.956,0.006,-34.433
+wisdm_watch,3.0,A1-held,kept,998,0.391,1.845,0.0,2.773,0.428,13.323
+wisdm_watch,3.0,A1-held,excluded by strict rule,2,0.5,1.061,0.053,2.069,0.5,14.153
+wisdm_watch,3.0,A1-random,kept,998,0.387,1.855,0.0,2.773,0.432,7.185
+wisdm_watch,3.0,A1-random,excluded by strict rule,2,0.5,1.061,0.053,2.069,0.5,7.66
+wisdm_watch,3.0,A2-random,kept,998,1.0,0.0,0.0,0.0,0.0,-12.119
+wisdm_watch,3.0,A2-random,excluded by strict rule,2,1.0,0.0,0.0,0.0,0.0,-12.246
+wisdm_watch,5.0,A1-held,kept,998,0.065,2.144,0.0,2.799,0.607,14.0
+wisdm_watch,5.0,A1-held,excluded by strict rule,2,0.0,2.24,2.128,2.352,1.0,14.153
+wisdm_watch,5.0,A1-random,kept,998,0.06,2.173,0.0,2.799,0.662,7.406
+wisdm_watch,5.0,A1-random,excluded by strict rule,2,0.0,2.24,2.128,2.352,1.0,7.66
+wisdm_watch,5.0,A2-random,kept,998,1.0,0.0,0.0,0.0,0.0,-11.69
+wisdm_watch,5.0,A2-random,excluded by strict rule,2,1.0,0.0,0.0,0.0,0.0,-11.388

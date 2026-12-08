@@ -97,14 +97,21 @@ def split_heldout(w: Windows, name: str, segs: list):
         te = np.flatnonzero(is_test_seg[w.seg])
         tr = np.flatnonzero(~is_test_seg[w.seg])
         return tr, te, kind
-    # temporal block: windows ending in the last third are test; windows overlapping the boundary are dropped
+    return (*split_temporal(w, segs), "temporal")
+
+
+def split_temporal(w: Windows, segs: list, guard: int = 1):
+    """Temporal block within every segment: windows starting at or after two-thirds of the segment are test;
+    training windows end at least `guard` windows before that point; windows crossing it are dropped. Deterministic.
+    (The temporal branch of split_heldout with guard 1, as Phase 1; Step B control B2; Phase 2 PAMAP2/MHEALTH use
+    guard 4, protocol section 2.1.)"""
     L = len(w.X[0])
     seg_len = np.array([len(s.data) for s in segs])[w.seg]
     boundary = np.floor(seg_len * 2 / 3).astype(int)
     end = w.start + L
-    tr = np.flatnonzero(end <= boundary - L)       # one-window buffer before the boundary
+    tr = np.flatnonzero(end <= boundary - guard * L)   # guard buffer before the boundary
     te = np.flatnonzero(w.start >= boundary)
-    return tr, te, "temporal"
+    return tr, te
 
 
 def split_lso(w: Windows, seed: int, test_frac: float = 0.3):

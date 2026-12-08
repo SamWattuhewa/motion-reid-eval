@@ -1,0 +1,28 @@
+PAMAP2/MHEALTH eligible sets (protocol s3 rule; RF activity macro-F1 within the margin of raw in all five seeds; no-ops removed). Descriptive use only.
+
+pamap2 3-point (3): P1_downsample_25, P3_quantise_64, P4_noise_0.1
+    excluded P1_downsample_10: F1 below margin in seeds [1, 2, 3]
+    excluded P1_downsample_5: F1 below margin in seeds [0, 1, 2, 3, 4]
+    excluded P1_downsample_2: F1 below margin in seeds [0, 1, 2, 3, 4]
+    excluded P3_quantise_16: F1 below margin in seeds [1, 3, 4]
+    excluded P3_quantise_4: F1 below margin in seeds [1, 2, 3]
+    excluded P4_noise_0.25: F1 below margin in seeds [4]
+    excluded P4_noise_0.5: F1 below margin in seeds [1, 2, 3, 4]
+    excluded P4_noise_1.0: F1 below margin in seeds [0, 1, 2, 3, 4]
+pamap2 5-point (6): P1_downsample_25, P3_quantise_64, P3_quantise_16, P3_quantise_4, P4_noise_0.1, P4_noise_0.25
+    excluded P1_downsample_10: F1 below margin in seeds [1]
+    excluded P1_downsample_5: F1 below margin in seeds [1, 2, 3, 4]
+    excluded P1_downsample_2: F1 below margin in seeds [0, 1, 2, 3, 4]
+    excluded P4_noise_0.5: F1 below margin in seeds [1]
+    excluded P4_noise_1.0: F1 below margin in seeds [1, 2, 3, 4]
+mhealth 3-point (6): P1_downsample_25, P1_downsample_10, P1_downsample_5, P3_quantise_64, P3_quantise_16, P4_noise_0.1
+    excluded P1_downsample_2: F1 below margin in seeds [0, 2, 3, 4]
+    excluded P3_quantise_4: F1 below margin in seeds [0, 1, 2, 3, 4]
+    excluded P4_noise_0.25: F1 below margin in seeds [0, 4]
+    excluded P4_noise_0.5: F1 below margin in seeds [0, 1, 2, 3, 4]
+    excluded P4_noise_1.0: F1 below margin in seeds [0, 1, 2, 3, 4]
+mhealth 5-point (7): P1_downsample_25, P1_downsample_10, P1_downsample_5, P3_quantise_64, P3_quantise_16, P4_noise_0.1, P4_noise_0.25
+    excluded P1_downsample_2: F1 below margin in seeds [0, 3, 4]
+    excluded P3_quantise_4: F1 below margin in seeds [0, 1, 2, 3, 4]
+    excluded P4_noise_0.5: F1 below margin in seeds [1, 4]
+    excluded P4_noise_1.0: F1 below margin in seeds [0, 1, 2, 3, 4]

@@ -1,0 +1,14 @@
+{
+  "dataset": "motionsense",
+  "seeds": [
+    0
+  ],
+  "regimes": [
+    "heldout"
+  ],
+  "conditions": null,
+  "attackers": [
+    "A1",
+    "A2"
+  ]
+}

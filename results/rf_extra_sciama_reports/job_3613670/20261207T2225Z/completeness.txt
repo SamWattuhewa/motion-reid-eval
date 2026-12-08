@@ -1,0 +1,11 @@
+pamap2 seed 0: 84/84 rows COMPLETE
+pamap2 seed 1: 84/84 rows COMPLETE
+pamap2 seed 2: 84/84 rows COMPLETE
+pamap2 seed 3: 84/84 rows COMPLETE
+pamap2 seed 4: 84/84 rows COMPLETE
+mhealth seed 0: 84/84 rows COMPLETE
+mhealth seed 1: 84/84 rows COMPLETE
+mhealth seed 2: 84/84 rows COMPLETE
+mhealth seed 3: 84/84 rows COMPLETE
+mhealth seed 4: 84/84 rows COMPLETE
+ALL COMPLETE

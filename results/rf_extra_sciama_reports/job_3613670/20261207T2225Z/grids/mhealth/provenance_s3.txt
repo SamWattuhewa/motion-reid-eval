@@ -1,0 +1,3 @@
+job 3613670_8 node gpu01.pri.sciama.icg.port commit c8b20d26288315102118ac5fd903d747aaaedba9 dataset mhealth seed 3 cpus 8
+2026-12-07T22:22:15+00:00
+done in 88s

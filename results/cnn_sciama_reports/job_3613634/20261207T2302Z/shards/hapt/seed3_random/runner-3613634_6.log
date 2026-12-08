@@ -1,0 +1,17 @@
+<lustre>/envs/paperc/lib/python3.11/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+<lustre>/Barin/projects/research-publications/C-motion-reidentification/release/motion-reid-eval/code/run_cnn.py:224: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  tot += float(loss) * len(b)
+cnn hapt A1 P0_raw random seed3: ok epochs 100 best 97 val 0.8148487626031164 (25.4s)
+cnn hapt A2 P1_downsample_25 random seed3: ok epochs 100 best 98 val 0.7937671860678277 (22.5s)
+cnn hapt A2 P1_downsample_10 random seed3: ok epochs 100 best 97 val 0.8047662694775435 (22.5s)
+cnn hapt A2 P1_downsample_5 random seed3: ok epochs 100 best 98 val 0.8111824014665444 (22.5s)
+cnn hapt A2 P1_downsample_2 random seed3: ok epochs 100 best 99 val 0.7424381301558204 (22.5s)
+cnn hapt A2 P3_quantise_64 random seed3: ok epochs 100 best 100 val 0.7763519706691109 (22.5s)
+cnn hapt A2 P3_quantise_16 random seed3: ok epochs 100 best 89 val 0.6846929422548121 (22.5s)
+cnn hapt A2 P3_quantise_4 random seed3: ok epochs 95 best 80 val 0.538955087076077 (21.4s)
+cnn hapt A2 P4_noise_0.1 random seed3: ok epochs 100 best 91 val 0.770852428964253 (22.5s)
+cnn hapt A2 P4_noise_0.25 random seed3: ok epochs 100 best 92 val 0.7561869844179652 (22.5s)
+cnn hapt A2 P4_noise_0.5 random seed3: ok epochs 100 best 99 val 0.6681943171402384 (22.5s)
+cnn hapt A2 P4_noise_1.0 random seed3: ok epochs 100 best 86 val 0.5050412465627865 (22.5s)

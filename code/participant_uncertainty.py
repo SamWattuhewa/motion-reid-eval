@@ -36,9 +36,15 @@ DATASETS = ["hapt", "motionsense", "wisdm_watch"]
 SEEDS = range(5)
 
 
-def load_counts(ds: str, conds: list[str]):
-    """-> subjects, correct[cond, regime, seed, subj], n[cond, regime, seed, subj] (window counts)."""
-    return S.reid_counts(ds, conds, REGIMES, list(SEEDS))
+METRICS = {"top1": ("n_top1_correct", "n_windows", "top1", ""),
+           "top5": ("n_top5_hit", "n_windows", "top5", "_top5"),
+           "recording": ("n_groups_correct", "n_groups", "recording_acc", "_recording")}
+
+
+def load_counts(ds: str, conds: list[str], metric: str = "top1"):
+    """-> subjects, correct[cond, regime, seed, subj], n[cond, regime, seed, subj] (window or group counts)."""
+    col, tot, _, _ = METRICS[metric]
+    return S.reid_counts(ds, conds, REGIMES, list(SEEDS), column=col, total=tot)
 
 
 def top1(C, N, W):
@@ -57,7 +63,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--B", type=int, default=2000)
     ap.add_argument("--seed", type=int, default=20261205)
+    ap.add_argument("--metric", choices=list(METRICS), default="top1",
+                    help="top1 (paper's main metric), top5 (window level) or recording (recording-group level); "
+                         "selections stay those made on top-1")
     a = ap.parse_args()
+    _, _, gcol, suffix = METRICS[a.metric]
     dc = pd.read_csv(ROOT / "decision_cost.csv")
     grid = pd.concat(pd.read_csv(f) for f in glob.glob(str(ROOT / "*" / "grid_confirm_*.csv")))
     rng = np.random.default_rng(a.seed)
@@ -66,13 +76,13 @@ def main():
         sel = dc[(dc.dataset == ds) & dc.limit.isin([3.0, 5.0])]
         # A1 exists only for format-keeping protections; every quantity here uses the common P1/P3/P4 set
         conds = sorted(c for c in set(grid[grid.dataset == ds].condition) if c.startswith(("P1_", "P3_", "P4_")))
-        subj, C, N = load_counts(ds, conds)
+        subj, C, N = load_counts(ds, conds, a.metric)
         S = len(subj)
         W = np.vstack([np.ones(S), rng.multinomial(S, np.ones(S) / S, size=a.B)])   # row 0 = point estimate
         T = top1(C, N, W)                                                            # (B+1, cond, regime)
         # sanity: point estimate reproduces the CSV seed-mean top-1
         g = grid[(grid.dataset == ds) & (grid.who == "A2") & grid.split.str.startswith("heldout")]
-        csv = 100 * g.groupby("condition").top1.mean()
+        csv = 100 * g.groupby("condition")[gcol].mean()
         ref = T[0, :, 2]
         assert np.allclose(ref, csv.reindex(conds).values, atol=1e-6), "bootstrap point estimate != CSV"
         ci = {c: i for i, c in enumerate(conds)}
@@ -103,11 +113,12 @@ def main():
                              choice="P4_noise_0.1", ref_best="P3_quantise_16", **summarise(d)))
         print(f"{ds}: {S} participants, {len(conds)} conditions, B={a.B}", flush=True)
     out = pd.DataFrame(rows)
-    out.round(3).to_csv(ROOT / "participant_uncertainty.csv", index=False)
+    out.round(3).to_csv(ROOT / f"participant_uncertainty{suffix}.csv", index=False)
     sp = pd.DataFrame(supp)
-    sp.round(3).to_csv(ROOT / "participant_uncertainty_supplement.csv", index=False)
+    sp.round(3).to_csv(ROOT / f"participant_uncertainty{suffix}_supplement.csv", index=False)
     pd.set_option("display.width", 200)
-    print("\nIntervals CONDITIONAL ON THE FIXED SELECTIONS (pp of window top-1; 95% percentile, paired participant "
+    unit = {"top1": "window top-1", "top5": "window top-5", "recording": "recording-group top-1"}[a.metric]
+    print(f"\nIntervals CONDITIONAL ON THE FIXED SELECTIONS (pp of {unit}; 95% percentile, paired participant "
           "bootstrap):")
     print(out.drop(columns=["ref_best"]).round(2).to_string(index=False))
     print("\nSupplementary: share of replicates where the fixed naive choice is still the A2-held best:")

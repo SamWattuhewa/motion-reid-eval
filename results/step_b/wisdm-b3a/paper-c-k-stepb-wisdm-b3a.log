@@ -1,0 +1,50 @@
+[{"stream_name":"stdout","time":288.275914719,"data":"b3 wisdm_watch transductive P3_quantise_64 seed0 draw0: ok 0.6463 (263.6s)\n"}
+,{"stream_name":"stdout","time":558.101438496,"data":"b3 wisdm_watch training_only P3_quantise_64 seed0 draw0: ok 0.6480 (259.6s)\n"}
+,{"stream_name":"stdout","time":769.008260672,"data":"b3 wisdm_watch transductive P3_quantise_16 seed0 draw0: ok 0.5963 (201.3s)\n"}
+,{"stream_name":"stdout","time":978.137314299,"data":"b3 wisdm_watch training_only P3_quantise_16 seed0 draw0: ok 0.5964 (199.5s)\n"}
+,{"stream_name":"stdout","time":1107.039056448,"data":"b3 wisdm_watch transductive P3_quantise_4 seed0 draw0: ok 0.4240 (119.5s)\n"}
+,{"stream_name":"stdout","time":1236.170254021,"data":"b3 wisdm_watch training_only P3_quantise_4 seed0 draw0: ok 0.4242 (119.8s)\n"}
+,{"stream_name":"stdout","time":1648.294241854,"data":"b3 wisdm_watch transductive P4_noise_0.1 seed0 draw0: ok 0.6195 (401.6s)\n"}
+,{"stream_name":"stdout","time":2064.172330594,"data":"b3 wisdm_watch training_only P4_noise_0.1 seed0 draw0: ok 0.6180 (405.4s)\n"}
+,{"stream_name":"stdout","time":2477.884308996,"data":"b3 wisdm_watch transductive P4_noise_0.25 seed0 draw0: ok 0.5502 (402.7s)\n"}
+,{"stream_name":"stdout","time":2891.991291121,"data":"b3 wisdm_watch training_only P4_noise_0.25 seed0 draw0: ok 0.5518 (403.4s)\n"}
+,{"stream_name":"stdout","time":3311.017270356,"data":"b3 wisdm_watch transductive P4_noise_0.5 seed0 draw0: ok 0.4572 (408.5s)\n"}
+,{"stream_name":"stdout","time":3728.665899411,"data":"b3 wisdm_watch training_only P4_noise_0.5 seed0 draw0: ok 0.4572 (406.9s)\n"}
+,{"stream_name":"stdout","time":4165.150744987,"data":"b3 wisdm_watch transductive P4_noise_1.0 seed0 draw0: ok 0.3209 (425.8s)\n"}
+,{"stream_name":"stdout","time":4607.110833657,"data":"b3 wisdm_watch training_only P4_noise_1.0 seed0 draw0: ok 0.3212 (431.3s)\n"}
+,{"stream_name":"stdout","time":4880.952949979,"data":"b3 wisdm_watch transductive P3_quantise_64 seed1 draw0: ok 0.6467 (263.7s)\n"}
+,{"stream_name":"stdout","time":5153.356237547,"data":"b3 wisdm_watch training_only P3_quantise_64 seed1 draw0: ok 0.6483 (262.4s)\n"}
+,{"stream_name":"stdout","time":5364.979531923,"data":"b3 wisdm_watch transductive P3_quantise_16 seed1 draw0: ok 0.5974 (202.0s)\n"}
+,{"stream_name":"stdout","time":5575.247014976,"data":"b3 wisdm_watch training_only P3_quantise_16 seed1 draw0: ok 0.5968 (200.6s)\n"}
+,{"stream_name":"stdout","time":5705.15061352,"data":"b3 wisdm_watch transductive P3_quantise_4 seed1 draw0: ok 0.4245 (120.5s)\n"}
+,{"stream_name":"stdout","time":5834.271492018,"data":"b3 wisdm_watch training_only P3_quantise_4 seed1 draw0: ok 0.4236 (119.7s)\n"}
+,{"stream_name":"stdout","time":6245.970105313,"data":"b3 wisdm_watch transductive P4_noise_0.1 seed1 draw0: ok 0.6189 (401.1s)\n"}
+,{"stream_name":"stdout","time":6658.807433239,"data":"b3 wisdm_watch training_only P4_noise_0.1 seed1 draw0: ok 0.6191 (402.4s)\n"}
+,{"stream_name":"stdout","time":7071.079299495,"data":"b3 wisdm_watch transductive P4_noise_0.25 seed1 draw0: ok 0.5526 (401.7s)\n"}
+,{"stream_name":"stdout","time":7481.357274417,"data":"b3 wisdm_watch training_only P4_noise_0.25 seed1 draw0: ok 0.5522 (399.7s)\n"}
+,{"stream_name":"stdout","time":7901.417489848,"data":"b3 wisdm_watch transductive P4_noise_0.5 seed1 draw0: ok 0.4586 (409.4s)\n"}
+,{"stream_name":"stdout","time":8322.769911162,"data":"b3 wisdm_watch training_only P4_noise_0.5 seed1 draw0: ok 0.4600 (410.7s)\n"}
+,{"stream_name":"stdout","time":8761.550384684,"data":"b3 wisdm_watch transductive P4_noise_1.0 seed1 draw0: ok 0.3215 (427.9s)\n"}
+,{"stream_name":"stdout","time":9200.418851733,"data":"b3 wisdm_watch training_only P4_noise_1.0 seed1 draw0: ok 0.3224 (428.0s)\n"}
+,{"stream_name":"stdout","time":9471.418897972,"data":"b3 wisdm_watch transductive P3_quantise_64 seed2 draw0: ok 0.6474 (261.2s)\n"}
+,{"stream_name":"stdout","time":9742.129958083,"data":"b3 wisdm_watch training_only P3_quantise_64 seed2 draw0: ok 0.6496 (260.8s)\n"}
+,{"stream_name":"stdout","time":9953.19634082,"data":"b3 wisdm_watch transductive P3_quantise_16 seed2 draw0: ok 0.5956 (201.3s)\n"}
+,{"stream_name":"stdout","time":10162.497490696,"data":"b3 wisdm_watch training_only P3_quantise_16 seed2 draw0: ok 0.5969 (199.6s)\n"}
+,{"stream_name":"stdout","time":10292.311841976,"data":"b3 wisdm_watch transductive P3_quantise_4 seed2 draw0: ok 0.4261 (120.4s)\n"}
+,{"stream_name":"stdout","time":10421.666402796,"data":"b3 wisdm_watch training_only P3_quantise_4 seed2 draw0: ok 0.4233 (119.9s)\n"}
+,{"stream_name":"stdout","time":10832.850827264,"data":"b3 wisdm_watch transductive P4_noise_0.1 seed2 draw0: ok 0.6188 (400.7s)\n"}
+,{"stream_name":"stdout","time":11246.458275615,"data":"b3 wisdm_watch training_only P4_noise_0.1 seed2 draw0: ok 0.6205 (403.0s)\n"}
+,{"stream_name":"stdout","time":11659.138074448,"data":"b3 wisdm_watch transductive P4_noise_0.25 seed2 draw0: ok 0.5534 (402.1s)\n"}
+,{"stream_name":"stdout","time":12073.130646397,"data":"b3 wisdm_watch training_only P4_noise_0.25 seed2 draw0: ok 0.5515 (403.4s)\n"}
+,{"stream_name":"stdout","time":12489.574204746,"data":"b3 wisdm_watch transductive P4_noise_0.5 seed2 draw0: ok 0.4568 (406.0s)\n"}
+,{"stream_name":"stdout","time":12909.675311516,"data":"b3 wisdm_watch training_only P4_noise_0.5 seed2 draw0: ok 0.4564 (409.4s)\n"}
+,{"stream_name":"stdout","time":13345.743553876,"data":"b3 wisdm_watch transductive P4_noise_1.0 seed2 draw0: ok 0.3175 (425.3s)\n"}
+,{"stream_name":"stdout","time":13783.126432056,"data":"b3 wisdm_watch training_only P4_noise_1.0 seed2 draw0: ok 0.3175 (426.8s)\n"}
+,{"stream_name":"stdout","time":13783.921742945,"data":"DONE [{'control': 'b3', 'dataset': 'wisdm_watch', 'seeds': '0,1,2', 'returncode': 0, 'seconds': 13777}]\n"}
+,{"stream_name":"stderr","time":13787.969218032,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":13787.969255429,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":13788.384232193,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":13788.3842625,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":13790.025987831,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":13791.328458526,"data":"[NbConvertApp] Writing 382870 bytes to __results__.html\n"}
+]

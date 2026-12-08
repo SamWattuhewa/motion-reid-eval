@@ -1,0 +1,23 @@
+{
+ "control": "b1",
+ "dataset": "hapt",
+ "preflight": {
+  "removed": [],
+  "zero_purged_by_seed": {
+   "0": [],
+   "1": [],
+   "2": [],
+   "3": [],
+   "4": []
+  },
+  "n_pool": 30,
+  "chance": 0.03333333333333333
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

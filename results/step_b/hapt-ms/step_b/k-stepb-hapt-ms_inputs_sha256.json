@@ -1,0 +1,8 @@
+{
+ "hapt.npz": "e994155aa500e56ec36d4a36148e364011b34a5fbf6d109540df8786cbca92ca",
+ "mhealth.npz": "0b26efeb2d99f61e916ee979566fdc99bf7ca24af56fc27ea450aa7251419ae1",
+ "motionsense.npz": "664bb9f857de3d6c01ce6be88c968b8d400dc5f415360b4097fadb974838aea8",
+ "pamap2.npz": "fd70dcd24d1d338ed6f0d9ae501954194ac34284c43a509fa2fcf2a0ea2c529f",
+ "wisdm_phone.npz": "1e0532cf0610186ae2c2c47770ac93b60745bbc02e34475ee9ad8f0ee7936e58",
+ "wisdm_watch.npz": "cd8364fba524b05d09caf0d38d6cafdc8e5cab190e56ad26b2536d532297409e"
+}

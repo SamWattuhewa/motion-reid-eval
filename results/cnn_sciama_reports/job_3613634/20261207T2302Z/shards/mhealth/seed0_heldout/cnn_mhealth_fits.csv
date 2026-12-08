@@ -1,0 +1,13 @@
+dataset,who,condition,regime,seed,status,attempts,error,n_fit,n_val,n_val_participants,n_test,n_classes,epochs_run,best_epoch,best_val_top1,seconds,device
+mhealth,A1,P0_raw,heldout,0,ok,1,,2002,330,10,1629,10,91,76,0.9121212121212121,8.9,cuda
+mhealth,A2,P1_downsample_25,heldout,0,ok,1,,2002,330,10,1629,10,100,92,0.9181818181818182,7.1,cuda
+mhealth,A2,P1_downsample_10,heldout,0,ok,1,,2002,330,10,1629,10,64,49,0.9212121212121213,4.6,cuda
+mhealth,A2,P1_downsample_5,heldout,0,ok,1,,2002,330,10,1629,10,63,48,0.9121212121212121,4.5,cuda
+mhealth,A2,P1_downsample_2,heldout,0,ok,1,,2002,330,10,1629,10,78,63,0.9212121212121213,5.5,cuda
+mhealth,A2,P3_quantise_64,heldout,0,ok,1,,2002,330,10,1629,10,52,37,0.9090909090909091,3.7,cuda
+mhealth,A2,P3_quantise_16,heldout,0,ok,1,,2002,330,10,1629,10,74,59,0.9151515151515152,5.3,cuda
+mhealth,A2,P3_quantise_4,heldout,0,ok,1,,2002,330,10,1629,10,98,83,0.796969696969697,7.0,cuda
+mhealth,A2,P4_noise_0.1,heldout,0,ok,1,,2002,330,10,1629,10,80,65,0.9151515151515152,5.7,cuda
+mhealth,A2,P4_noise_0.25,heldout,0,ok,1,,2002,330,10,1629,10,84,69,0.9242424242424242,6.0,cuda
+mhealth,A2,P4_noise_0.5,heldout,0,ok,1,,2002,330,10,1629,10,79,64,0.8818181818181818,5.6,cuda
+mhealth,A2,P4_noise_1.0,heldout,0,ok,1,,2002,330,10,1629,10,84,69,0.7636363636363637,6.0,cuda

@@ -1,0 +1,30 @@
+Equivalent settings (identical per-participant summaries):
+    dataset condition_1      condition_2  compared_rows  reid_identical  activity_identical
+wisdm_watch      P0_raw P1_downsample_25           1530            True                True
+
+Metric sensitivity of the fixed top-1 choices under A2-held (EXPLORATORY; conditional on the selections; points of the named metric):
+    dataset  margin            selector         choice    metric  n_candidates metric_best_point  excess_point  excess_median  excess_lo  excess_hi  p_gt0  p_gt2  agreement
+       hapt     3.0 reference (A2-held)   P4_noise_0.5      top5             8   P1_downsample_5          0.54           0.55       0.00       4.04   0.64   0.18       0.36
+       hapt     3.0 reference (A2-held)   P4_noise_0.5 recording             8      P4_noise_0.5          0.00           0.00       0.00       2.60   0.39   0.06       0.61
+       hapt     3.0   naive (A1-random)   P4_noise_0.5      top5             8   P1_downsample_5          0.54           0.55       0.00       4.04   0.64   0.18       0.36
+       hapt     3.0   naive (A1-random)   P4_noise_0.5 recording             8      P4_noise_0.5          0.00           0.00       0.00       2.60   0.39   0.06       0.61
+       hapt     5.0 reference (A2-held)   P4_noise_1.0      top5            11   P1_downsample_2          2.32           2.38       0.00       6.43   0.88   0.58       0.12
+       hapt     5.0 reference (A2-held)   P4_noise_1.0 recording            11      P4_noise_1.0          0.00           0.00       0.00       3.62   0.39   0.10       0.61
+       hapt     5.0   naive (A1-random)   P4_noise_1.0      top5            11   P1_downsample_2          2.32           2.38       0.00       6.43   0.88   0.58       0.12
+       hapt     5.0   naive (A1-random)   P4_noise_1.0 recording            11      P4_noise_1.0          0.00           0.00       0.00       3.62   0.39   0.10       0.61
+motionsense     3.0 reference (A2-held)   P4_noise_0.5      top5             7    P3_quantise_16          5.05           5.02       0.33       9.83   0.98   0.89       0.02
+motionsense     3.0 reference (A2-held)   P4_noise_0.5 recording             7      P4_noise_0.5          0.00           0.00       0.00       1.53   0.19   0.01       0.81
+motionsense     3.0   naive (A1-random)   P4_noise_0.5      top5             7    P3_quantise_16          5.05           5.02       0.33       9.83   0.98   0.89       0.02
+motionsense     3.0   naive (A1-random)   P4_noise_0.5 recording             7      P4_noise_0.5          0.00           0.00       0.00       1.53   0.19   0.01       0.81
+motionsense     5.0 reference (A2-held)   P4_noise_1.0      top5            10    P3_quantise_16          4.99           5.39       0.32      10.78   0.98   0.91       0.02
+motionsense     5.0 reference (A2-held)   P4_noise_1.0 recording            10      P4_noise_1.0          0.00           0.00       0.00       1.11   0.08   0.01       0.92
+motionsense     5.0   naive (A1-random)   P4_noise_1.0      top5            10    P3_quantise_16          4.99           5.39       0.32      10.78   0.98   0.91       0.02
+motionsense     5.0   naive (A1-random)   P4_noise_1.0 recording            10      P4_noise_1.0          0.00           0.00       0.00       1.11   0.08   0.01       0.92
+wisdm_watch     3.0 reference (A2-held) P3_quantise_16      top5             5    P3_quantise_16          0.00           0.00       0.00       0.00   0.00   0.00       1.00
+wisdm_watch     3.0 reference (A2-held) P3_quantise_16 recording             5    P3_quantise_16          0.00           0.00       0.00       0.00   0.01   0.00       0.99
+wisdm_watch     3.0   naive (A1-random)   P4_noise_0.1      top5             5    P3_quantise_16          1.77           1.76       1.24       2.31   1.00   0.21       0.00
+wisdm_watch     3.0   naive (A1-random)   P4_noise_0.1 recording             5    P3_quantise_16          1.48           1.42       0.26       2.81   0.99   0.19       0.01
+wisdm_watch     5.0 reference (A2-held) P3_quantise_16      top5             5    P3_quantise_16          0.00           0.00       0.00       0.00   0.00   0.00       1.00
+wisdm_watch     5.0 reference (A2-held) P3_quantise_16 recording             5    P3_quantise_16          0.00           0.00       0.00       0.00   0.01   0.00       0.99
+wisdm_watch     5.0   naive (A1-random)   P4_noise_0.1      top5             5    P3_quantise_16          1.77           1.76       1.24       2.31   1.00   0.21       0.00
+wisdm_watch     5.0   naive (A1-random)   P4_noise_0.1 recording             5    P3_quantise_16          1.48           1.42       0.26       2.81   0.99   0.19       0.01

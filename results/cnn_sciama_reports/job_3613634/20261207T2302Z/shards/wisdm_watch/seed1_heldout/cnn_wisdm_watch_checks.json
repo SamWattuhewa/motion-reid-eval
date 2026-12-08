@@ -1,0 +1,40 @@
+{
+ "dataset": "wisdm_watch",
+ "torch": "2.15.0+cu132",
+ "cuda": true,
+ "seeds": [
+  1
+ ],
+ "regimes": [
+  "heldout"
+ ],
+ "fs": 20.0,
+ "window_len": 51,
+ "noop": {
+  "P1_downsample_25": true,
+  "P1_downsample_10": false,
+  "P1_downsample_5": false,
+  "P1_downsample_2": false,
+  "P3_quantise_64": false,
+  "P3_quantise_16": false,
+  "P3_quantise_4": false,
+  "P4_noise_0.1": false,
+  "P4_noise_0.25": false,
+  "P4_noise_0.5": false,
+  "P4_noise_1.0": false
+ },
+ "seed_checks": {
+  "1": {
+   "heldout": {
+    "n_fit": 68099,
+    "n_val": 11805,
+    "n_dropped": 907,
+    "val_participants": 51,
+    "no_val_participants": []
+   }
+  }
+ },
+ "removed_participants": [],
+ "n_participants": 51,
+ "chance": 0.0196078431372549
+}

@@ -1,0 +1,14 @@
+{
+  "dataset": "mhealth",
+  "seeds": [
+    4
+  ],
+  "regimes": [
+    "heldout"
+  ],
+  "conditions": null,
+  "attackers": [
+    "A1",
+    "A2"
+  ]
+}

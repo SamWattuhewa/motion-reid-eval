@@ -1,0 +1,17 @@
+<lustre>/envs/paperc/lib/python3.11/site-packages/torch/nn/modules/conv.py:380: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1135.)
+  return F.conv1d(
+<lustre>/Barin/projects/research-publications/C-motion-reidentification/release/motion-reid-eval/code/run_cnn.py:224: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  tot += float(loss) * len(b)
+cnn motionsense A1 P0_raw random seed2: ok epochs 100 best 100 val 0.9182862190812721 (59.4s)
+cnn motionsense A2 P1_downsample_25 random seed2: ok epochs 100 best 86 val 0.9182862190812721 (45.7s)
+cnn motionsense A2 P1_downsample_10 random seed2: ok epochs 67 best 52 val 0.9054770318021201 (72.4s)
+cnn motionsense A2 P1_downsample_5 random seed2: ok epochs 62 best 47 val 0.9090106007067138 (71.7s)
+cnn motionsense A2 P1_downsample_2 random seed2: ok epochs 75 best 60 val 0.8480565371024735 (86.8s)
+cnn motionsense A2 P3_quantise_64 random seed2: ok epochs 56 best 41 val 0.9019434628975265 (64.9s)
+cnn motionsense A2 P3_quantise_16 random seed2: ok epochs 68 best 53 val 0.8281802120141343 (78.7s)
+cnn motionsense A2 P3_quantise_4 random seed2: ok epochs 66 best 51 val 0.6417844522968198 (76.7s)
+cnn motionsense A2 P4_noise_0.1 random seed2: ok epochs 82 best 67 val 0.9134275618374559 (95.0s)
+cnn motionsense A2 P4_noise_0.25 random seed2: ok epochs 77 best 62 val 0.8780918727915195 (89.1s)
+cnn motionsense A2 P4_noise_0.5 random seed2: ok epochs 94 best 79 val 0.842756183745583 (108.6s)
+cnn motionsense A2 P4_noise_1.0 random seed2: ok epochs 85 best 70 val 0.7579505300353356 (98.4s)

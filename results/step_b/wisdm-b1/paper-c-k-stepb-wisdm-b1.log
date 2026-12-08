@@ -1,0 +1,33 @@
+[{"stream_name":"stdout","time":442.263182497,"data":"b1 wisdm_watch full P0_raw seed0 draw0: ok 0.7986 (387.0s)\n"}
+,{"stream_name":"stdout","time":619.785216804,"data":"b1 wisdm_watch purged P0_raw seed0 draw0: ok 0.7115 (177.5s)\n"}
+,{"stream_name":"stdout","time":803.818607628,"data":"b1 wisdm_watch size_matched P0_raw seed0 draw0: ok 0.7481 (184.0s)\n"}
+,{"stream_name":"stdout","time":986.704977462,"data":"b1 wisdm_watch size_matched P0_raw seed0 draw1: ok 0.7489 (182.7s)\n"}
+,{"stream_name":"stdout","time":1167.278724235,"data":"b1 wisdm_watch size_matched P0_raw seed0 draw2: ok 0.7511 (180.4s)\n"}
+,{"stream_name":"stdout","time":1553.589258709,"data":"b1 wisdm_watch full P0_raw seed1 draw0: ok 0.8019 (386.3s)\n"}
+,{"stream_name":"stdout","time":1734.74090157,"data":"b1 wisdm_watch purged P0_raw seed1 draw0: ok 0.7185 (181.1s)\n"}
+,{"stream_name":"stdout","time":1914.170089406,"data":"b1 wisdm_watch size_matched P0_raw seed1 draw0: ok 0.7548 (179.4s)\n"}
+,{"stream_name":"stdout","time":2094.101343776,"data":"b1 wisdm_watch size_matched P0_raw seed1 draw1: ok 0.7562 (179.8s)\n"}
+,{"stream_name":"stdout","time":2272.369929848,"data":"b1 wisdm_watch size_matched P0_raw seed1 draw2: ok 0.7528 (178.1s)\n"}
+,{"stream_name":"stdout","time":2652.84453294,"data":"b1 wisdm_watch full P0_raw seed2 draw0: ok 0.7992 (380.4s)\n"}
+,{"stream_name":"stdout","time":2828.661022363,"data":"b1 wisdm_watch purged P0_raw seed2 draw0: ok 0.7123 (175.8s)\n"}
+,{"stream_name":"stdout","time":3005.037079861,"data":"b1 wisdm_watch size_matched P0_raw seed2 draw0: ok 0.7504 (176.4s)\n"}
+,{"stream_name":"stdout","time":3180.333446206,"data":"b1 wisdm_watch size_matched P0_raw seed2 draw1: ok 0.7483 (175.2s)\n"}
+,{"stream_name":"stdout","time":3355.875724004,"data":"b1 wisdm_watch size_matched P0_raw seed2 draw2: ok 0.7490 (175.5s)\n"}
+,{"stream_name":"stdout","time":3739.735983678,"data":"b1 wisdm_watch full P0_raw seed3 draw0: ok 0.8000 (383.7s)\n"}
+,{"stream_name":"stdout","time":3913.730708676,"data":"b1 wisdm_watch purged P0_raw seed3 draw0: ok 0.7130 (174.0s)\n"}
+,{"stream_name":"stdout","time":4095.825105365,"data":"b1 wisdm_watch size_matched P0_raw seed3 draw0: ok 0.7486 (182.0s)\n"}
+,{"stream_name":"stdout","time":4274.21669186,"data":"b1 wisdm_watch size_matched P0_raw seed3 draw1: ok 0.7500 (178.3s)\n"}
+,{"stream_name":"stdout","time":4452.428974761,"data":"b1 wisdm_watch size_matched P0_raw seed3 draw2: ok 0.7501 (178.1s)\n"}
+,{"stream_name":"stdout","time":4829.482967183,"data":"b1 wisdm_watch full P0_raw seed4 draw0: ok 0.7985 (376.9s)\n"}
+,{"stream_name":"stdout","time":5009.445180145,"data":"b1 wisdm_watch purged P0_raw seed4 draw0: ok 0.7137 (179.9s)\n"}
+,{"stream_name":"stdout","time":5184.040476141,"data":"b1 wisdm_watch size_matched P0_raw seed4 draw0: ok 0.7497 (174.6s)\n"}
+,{"stream_name":"stdout","time":5359.538908295,"data":"b1 wisdm_watch size_matched P0_raw seed4 draw1: ok 0.7490 (175.4s)\n"}
+,{"stream_name":"stdout","time":5534.400707026,"data":"b1 wisdm_watch size_matched P0_raw seed4 draw2: ok 0.7492 (174.8s)\n"}
+,{"stream_name":"stdout","time":5535.120847231,"data":"DONE [{'control': 'b1', 'dataset': 'wisdm_watch', 'seeds': '0,1,2,3,4', 'returncode': 0, 'seconds': 5527}]\n"}
+,{"stream_name":"stderr","time":5538.535821269,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5538.53586226,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5539.048533043,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5539.048571921,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5540.535976877,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5542.195665925,"data":"[NbConvertApp] Writing 382874 bytes to __results__.html\n"}
+]

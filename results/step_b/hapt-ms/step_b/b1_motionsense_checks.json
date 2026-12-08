@@ -1,0 +1,23 @@
+{
+ "control": "b1",
+ "dataset": "motionsense",
+ "preflight": {
+  "removed": [],
+  "zero_purged_by_seed": {
+   "0": [],
+   "1": [],
+   "2": [],
+   "3": [],
+   "4": []
+  },
+  "n_pool": 24,
+  "chance": 0.041666666666666664
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

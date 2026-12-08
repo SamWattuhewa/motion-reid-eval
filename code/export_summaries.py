@@ -15,6 +15,7 @@ uncompressed for all runs). Every analysis in the paper needs only per-participa
 
 The window-level prediction files are not part of this repository; this script documents how the summaries were
 produced from them. Usage: python code/export_summaries.py <directory searched recursively for <dataset>/<condition>_s<seed>.npz> [out_dir]
+[datasets, comma-separated; default the three core datasets]
 """
 from __future__ import annotations
 
@@ -64,5 +65,5 @@ def export(src: Path, ds: str, out: Path = OUT):
 
 if __name__ == "__main__":
     dst = Path(sys.argv[2]) if len(sys.argv) > 2 else OUT
-    for ds in DATASETS:
+    for ds in (sys.argv[3].split(",") if len(sys.argv) > 3 else DATASETS):   # e.g. "pamap2,mhealth" (Phase 2)
         export(Path(sys.argv[1]), ds, dst)

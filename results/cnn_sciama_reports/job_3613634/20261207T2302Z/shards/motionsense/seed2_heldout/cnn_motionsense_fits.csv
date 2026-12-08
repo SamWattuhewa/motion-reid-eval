@@ -1,0 +1,13 @@
+dataset,who,condition,regime,seed,status,attempts,error,n_fit,n_val,n_val_participants,n_test,n_classes,epochs_run,best_epoch,best_val_top1,seconds,device
+motionsense,A1,P0_raw,heldout,2,ok,1,,13874,2489,24,4960,24,37,22,0.8826838087585376,21.4,cuda
+motionsense,A2,P1_downsample_25,heldout,2,ok,1,,13874,2489,24,4960,24,39,24,0.8971474487746083,19.4,cuda
+motionsense,A2,P1_downsample_10,heldout,2,ok,1,,13874,2489,24,4960,24,51,36,0.8931297709923665,25.3,cuda
+motionsense,A2,P1_downsample_5,heldout,2,ok,1,,13874,2489,24,4960,24,70,55,0.8951386098834874,34.6,cuda
+motionsense,A2,P1_downsample_2,heldout,2,ok,1,,13874,2489,24,4960,24,93,78,0.8714343109682603,45.8,cuda
+motionsense,A2,P3_quantise_64,heldout,2,ok,1,,13874,2489,24,4960,24,36,21,0.8935315387705905,18.0,cuda
+motionsense,A2,P3_quantise_16,heldout,2,ok,1,,13874,2489,24,4960,24,63,48,0.821213338690237,31.2,cuda
+motionsense,A2,P3_quantise_4,heldout,2,ok,1,,13874,2489,24,4960,24,61,46,0.6552832462836481,30.2,cuda
+motionsense,A2,P4_noise_0.1,heldout,2,ok,1,,13874,2489,24,4960,24,49,34,0.8975492165528325,24.3,cuda
+motionsense,A2,P4_noise_0.25,heldout,2,ok,1,,13874,2489,24,4960,24,63,48,0.8927280032141423,31.2,cuda
+motionsense,A2,P4_noise_0.5,heldout,2,ok,1,,13874,2489,24,4960,24,62,47,0.8509441542788269,30.7,cuda
+motionsense,A2,P4_noise_1.0,heldout,2,ok,1,,13874,2489,24,4960,24,44,29,0.7255926074728807,21.9,cuda

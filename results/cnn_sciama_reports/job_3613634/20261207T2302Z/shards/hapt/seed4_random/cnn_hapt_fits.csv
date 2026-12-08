@@ -1,0 +1,13 @@
+dataset,who,condition,regime,seed,status,attempts,error,n_fit,n_val,n_val_participants,n_test,n_classes,epochs_run,best_epoch,best_val_top1,seconds,device
+hapt,A1,P0_raw,random,4,ok,1,,6198,1091,30,3122,30,100,96,0.7965169569202566,24.6,cuda
+hapt,A2,P1_downsample_25,random,4,ok,1,,6198,1091,30,3122,30,100,97,0.7873510540788268,21.9,cuda
+hapt,A2,P1_downsample_10,random,4,ok,1,,6198,1091,30,3122,30,100,96,0.8313473877176902,21.9,cuda
+hapt,A2,P1_downsample_5,random,4,ok,1,,6198,1091,30,3122,30,100,97,0.8295142071494043,21.9,cuda
+hapt,A2,P1_downsample_2,random,4,ok,1,,6198,1091,30,3122,30,100,96,0.7836846929422548,21.9,cuda
+hapt,A2,P3_quantise_64,random,4,ok,1,,6198,1091,30,3122,30,100,97,0.7616865261228231,21.9,cuda
+hapt,A2,P3_quantise_16,random,4,ok,1,,6198,1091,30,3122,30,100,93,0.696608615948671,21.9,cuda
+hapt,A2,P3_quantise_4,random,4,ok,1,,6198,1091,30,3122,30,63,48,0.532538955087076,13.9,cuda
+hapt,A2,P4_noise_0.1,random,4,ok,1,,6198,1091,30,3122,30,100,97,0.7836846929422548,21.9,cuda
+hapt,A2,P4_noise_0.25,random,4,ok,1,,6198,1091,30,3122,30,100,99,0.7561869844179652,21.9,cuda
+hapt,A2,P4_noise_0.5,random,4,ok,1,,6198,1091,30,3122,30,100,88,0.6526122823098075,21.9,cuda
+hapt,A2,P4_noise_1.0,random,4,ok,1,,6198,1091,30,3122,30,82,67,0.4912923923006416,18.0,cuda

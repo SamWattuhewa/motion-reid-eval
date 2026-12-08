@@ -1,0 +1,4 @@
+dataset,participants,test_participants_A1-random,test_participants_A1-held,test_participants_A2-random,test_participants_A2-held,activity_fold_per_seed,half_size,min_activity_in_selection_half_median,min_activity_in_scoring_half_median,splits_selection_half_below_2,splits_scoring_half_below_2
+hapt,30,30,30,30,30,9/9/9/9/9,15,3.0,3.0,40,34
+motionsense,24,24,24,24,24,7/7/7/7/7,12,2.0,2.0,181,159
+wisdm_watch,51,51,51,51,51,15/15/15/15/15,25,5.0,6.0,2,0

@@ -1,0 +1,195 @@
+{
+ "3-point (primary)|hapt": {
+  "status": "FAIL",
+  "n": 30,
+  "redrawn": 0,
+  "primary": {
+   "X_upper": 2.0770367377896584,
+   "M_lo": -39.67686701129155,
+   "M_hi": -20.852784732803777,
+   "cost_ok": false,
+   "mis_ok": true,
+   "pass": false,
+   "category": "COST NOT SHOWN SMALL"
+  },
+  "descriptive_005": {
+   "X_upper": 1.530321429158002,
+   "M_lo": -38.708817656439905,
+   "M_hi": -22.832416762522094,
+   "cost_ok": true,
+   "mis_ok": true,
+   "pass": true,
+   "category": "PASS"
+  },
+  "missing": [],
+  "point": {
+   "X": 0.08321707199716734,
+   "M": -30.70744886591834,
+   "share_absM_gt5": 1.0,
+   "ties": 0,
+   "X_sd_folds": 1.157937576012123,
+   "M_sd_folds": 5.3772831538344095
+  }
+ },
+ "3-point (primary)|motionsense": {
+  "status": "FAIL",
+  "n": 24,
+  "redrawn": 0,
+  "primary": {
+   "X_upper": 2.1978784456763063,
+   "M_lo": -27.80747836487633,
+   "M_hi": -14.664767675693753,
+   "cost_ok": false,
+   "mis_ok": true,
+   "pass": false,
+   "category": "COST NOT SHOWN SMALL"
+  },
+  "descriptive_005": {
+   "X_upper": 1.0913383668440426,
+   "M_lo": -27.089931546222562,
+   "M_hi": -15.414797324223255,
+   "cost_ok": true,
+   "mis_ok": true,
+   "pass": true,
+   "category": "PASS"
+  },
+  "missing": [],
+  "point": {
+   "X": -0.3878843876041414,
+   "M": -21.576409677436814,
+   "share_absM_gt5": 1.0,
+   "ties": 0,
+   "X_sd_folds": 0.7036253939965147,
+   "M_sd_folds": 2.8541554310782393
+  }
+ },
+ "3-point (primary)|wisdm_watch": {
+  "status": "FAIL",
+  "n": 51,
+  "redrawn": 0,
+  "primary": {
+   "X_upper": 0.05677288021014899,
+   "M_lo": -4.004950600766442,
+   "M_hi": 0.22124580185241913,
+   "cost_ok": true,
+   "mis_ok": false,
+   "pass": false,
+   "category": "MISSTATEMENT NOT SHOWN LARGE"
+  },
+  "descriptive_005": {
+   "X_upper": 0.009034501732450807,
+   "M_lo": -3.8832562475060652,
+   "M_hi": 0.06255357035641672,
+   "cost_ok": true,
+   "mis_ok": false,
+   "pass": false,
+   "category": "MISSTATEMENT NOT SHOWN LARGE"
+  },
+  "missing": [],
+  "point": {
+   "X": 0.0,
+   "M": -2.0496010146908388,
+   "share_absM_gt5": 0.005,
+   "ties": 0,
+   "X_sd_folds": 0.0,
+   "M_sd_folds": 1.07782075040491
+  }
+ },
+ "verdict": "NOT SUPPORTED",
+ "5-point (descriptive, no verdict)|hapt": {
+  "status": "FAIL",
+  "n": 30,
+  "redrawn": 0,
+  "primary": {
+   "X_upper": 2.4101267353556577,
+   "M_lo": -23.849326715927866,
+   "M_hi": -5.764977988135062,
+   "cost_ok": false,
+   "mis_ok": true,
+   "pass": false,
+   "category": "COST NOT SHOWN SMALL"
+  },
+  "descriptive_005": {
+   "X_upper": 1.3810180835850878,
+   "M_lo": -22.634786731782782,
+   "M_hi": -7.456281937778991,
+   "cost_ok": true,
+   "mis_ok": true,
+   "pass": true,
+   "category": "PASS"
+  },
+  "missing": [],
+  "point": {
+   "X": -0.1850199490251992,
+   "M": -15.061699712630253,
+   "share_absM_gt5": 1.0,
+   "ties": 0,
+   "X_sd_folds": 2.0510328216571234,
+   "M_sd_folds": 3.7729625654941583
+  }
+ },
+ "5-point (descriptive, no verdict)|motionsense": {
+  "status": "FAIL",
+  "n": 24,
+  "redrawn": 0,
+  "primary": {
+   "X_upper": 2.597577436854081,
+   "M_lo": -6.340506358187525,
+   "M_hi": 8.484734263239458,
+   "cost_ok": false,
+   "mis_ok": false,
+   "pass": false,
+   "category": "BOTH"
+  },
+  "descriptive_005": {
+   "X_upper": 1.5633369965927488,
+   "M_lo": -5.441896177532708,
+   "M_hi": 7.776946890963385,
+   "cost_ok": true,
+   "mis_ok": false,
+   "pass": false,
+   "category": "MISSTATEMENT NOT SHOWN LARGE"
+  },
+  "missing": [],
+  "point": {
+   "X": -1.0955554000135723,
+   "M": 1.1571195622938633,
+   "share_absM_gt5": 0.18,
+   "ties": 0,
+   "X_sd_folds": 1.7317069656417095,
+   "M_sd_folds": 3.3545392262613003
+  }
+ },
+ "5-point (descriptive, no verdict)|wisdm_watch": {
+  "status": "FAIL",
+  "n": 51,
+  "redrawn": 0,
+  "primary": {
+   "X_upper": 0.05677288021014899,
+   "M_lo": -4.004950600766442,
+   "M_hi": 0.22124580185241913,
+   "cost_ok": true,
+   "mis_ok": false,
+   "pass": false,
+   "category": "MISSTATEMENT NOT SHOWN LARGE"
+  },
+  "descriptive_005": {
+   "X_upper": 0.009034501732450807,
+   "M_lo": -3.8832562475060652,
+   "M_hi": 0.06255357035641672,
+   "cost_ok": true,
+   "mis_ok": false,
+   "pass": false,
+   "category": "MISSTATEMENT NOT SHOWN LARGE"
+  },
+  "missing": [],
+  "point": {
+   "X": 0.0,
+   "M": -2.0496010146908388,
+   "share_absM_gt5": 0.005,
+   "ties": 0,
+   "X_sd_folds": 0.0,
+   "M_sd_folds": 1.07782075040491
+  }
+ }
+}

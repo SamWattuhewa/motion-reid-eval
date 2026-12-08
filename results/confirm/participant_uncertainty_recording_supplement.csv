@@ -1,0 +1,7 @@
+dataset,limit,naive_choice,n_candidates,share_naive_choice_is_ref_best,most_common_ref_best
+hapt,3.0,P4_noise_0.5,8,0.585,P4_noise_0.5
+hapt,5.0,P4_noise_1.0,11,0.581,P4_noise_1.0
+motionsense,3.0,P4_noise_0.5,7,0.782,P4_noise_0.5
+motionsense,5.0,P4_noise_1.0,10,0.916,P4_noise_1.0
+wisdm_watch,3.0,P4_noise_0.1,5,0.012,P3_quantise_16
+wisdm_watch,5.0,P4_noise_0.1,5,0.012,P3_quantise_16
