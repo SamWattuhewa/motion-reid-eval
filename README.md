@@ -2,8 +2,9 @@
 
 Code, run scripts, per-participant prediction summaries and analysis outputs for the paper
 
-> **Choosing a protection versus estimating its risk: evaluation-regime effects in motion-sensor re-identification**
-> (manuscript in preparation).
+> **How Evaluation Splits Affect Re-identification Risk Estimates for Protected Wearable Motion Data**
+> (manuscript; working title until 2026-12-08: "Choosing a protection versus estimating its risk: evaluation-regime
+> effects in motion-sensor re-identification").
 
 The study asks whether two common evaluation shortcuts change two decisions about releasing smartphone and
 smartwatch motion data: which release-time protection to choose, and how much identification risk to report.
@@ -136,8 +137,10 @@ Participant numbers are the datasets' own public pseudonymous identifiers. No se
    git status results/        # expected: no modified files
    ```
 
-   With the package versions in `requirements.txt` the outputs are byte-identical to the committed ones (checked
-   before release, from a fresh copy of the repository). Bootstrap analyses use fixed seeds.
+   With the package versions in `requirements.txt` (checked with Python 3.14 on a fresh copy of the repository), the
+   text and CSV outputs are identical to the committed ones. The figure renders identically, but its PDF bytes differ
+   in embedded metadata such as the creation date. Bootstrap analyses use fixed seeds. The values in the paper's
+   tables were transcribed from these outputs.
 
 2. **Models (hours).** Retraining from the raw data repeats the experiments themselves (next section). Phase 1
    random forests ran on Kaggle CPU kernels whose package versions were not logged, so retrained numbers may
@@ -161,8 +164,45 @@ sh runners/run_local.sh data/processed      # writes results/rerun/, including r
 - **Phase 2** ran on the University of Portsmouth SCIAMA cluster with the scripts in `runners/sciama/`:
   - the CNN as a 50-shard SLURM array on MIG GPU slices (590 trainings);
   - the PAMAP2/MHEALTH random-forest grid as a 10-task array.
-- The scripts assume the cluster's directory layout; the commands inside them run on any machine with the listed
-  packages and PyTorch.
+- The SLURM scripts assume the cluster's directory layout. The same steps on any machine (a GPU is strongly
+  recommended for the CNN; the recorded environment was Python 3.11 with torch 2.15.0, and each shard's full
+  `pip freeze` is in `results/cnn_sciama_reports/`):
+
+  ```
+  pip install -r requirements.txt torch
+  python code/fetch_data.py data/raw
+  python code/loaders.py data/raw data/processed hapt motionsense wisdm_watch pamap2 mhealth
+
+  # CNN: one run per dataset, seed and regime (the 50 shards)
+  for ds in hapt motionsense wisdm_watch pamap2 mhealth; do
+    for s in 0 1 2 3 4; do
+      for r in random heldout; do
+        python code/run_cnn.py data/processed results/rerun/cnn-full/$ds/seed${s}_$r $ds $s --regimes $r
+      done
+    done
+  done
+  python code/merge_cnn_shards.py results/rerun/cnn-full results/rerun/cnn-merged
+
+  # PAMAP2/MHEALTH random-forest grid, summaries and eligible sets
+  for ds in pamap2 mhealth; do
+    for s in 0 1 2 3 4; do
+      python code/run_grid.py data/processed results/rerun/rf-extra/$ds/grid_s$s.csv $ds $s, \
+        --preds results/rerun/rf-extra/preds
+    done
+  done
+  python code/export_summaries.py results/rerun/rf-extra/preds results/rerun/rf-extra pamap2,mhealth
+  python code/extra_eligible.py results/rerun/rf-extra results/rerun/rf-extra/*/grid_s*.csv \
+    --checks results/rerun/cnn-full/pamap2/*/cnn_pamap2_checks.json results/rerun/cnn-full/mhealth/*/cnn_mhealth_checks.json
+
+  # Phase 2 analyses
+  python code/h1_phase2.py results/rerun/cnn-merged results/rerun/h1_phase2.txt
+  python code/phase2_descriptive.py results/rerun/cnn-merged --rf-extra results/rerun/rf-extra \
+    --out results/rerun/phase2_descriptive.txt
+  ```
+
+  Retrained numbers can differ slightly from the published ones (GPU nondeterminism, library versions). One
+  published fit (WISDM, A2, quantise 16, random regime, seed 0) came from a separate timing job and was imported
+  into its shard (`code/import_cnn_fit.py`, `protocol/PHASE2_EXECUTION_NOTES.md`); a full rerun simply trains it.
 
 ## Status
 
