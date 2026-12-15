@@ -210,4 +210,4 @@ Phase 1 is exploratory. Phase 2 follows the frozen protocol; see the paper for i
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Datasets: their own licences, above.
+Code: MIT (see `LICENSE`), copyright (c) 2026 University of Portsmouth. Datasets: their own licences, above.
